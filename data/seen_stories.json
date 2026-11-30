@@ -1,61 +1,5 @@
 [
   {
-    "key": "https://techcrunch.com/2026/10/29/doordash-to-acquire-instacart-for-17b/",
-    "date": "2026-10-30",
-    "headline": "DoorDash Acquires Instacart, $17B Deal Confirmed",
-    "detail": "Definitive agreement signed Oct 29; closes end of 2027 or early 2028.",
-    "so_what": "DoorDash \u2014 already ResX's most relevant delivery-to-reservation adjacent player via DashOS and the SevenRooms integration \u2014 just agreed to acquire Instacart for $17B. The combined entity will span restaurant delivery, grocery delivery, and 150K+ merchant locations under one platform. DashPass and Instacart+ will merge into a single membership. This further consolidates DoorDash's position as a super-platform that competes for operator data and guest relationships upstream of the reservation moment. The deal also faces regulatory scrutiny (NYC DCWP already flagged it). ResX should watch whether DoorDash's operator-data ambitions accelerate post-deal and how SevenRooms is positioned within the combined stack."
-  },
-  {
-    "key": "https://www.nrn.com/independent-restaurants/tiktok-launches-must-eat-a-dining-guide-powered-by-content-creators",
-    "date": "2026-10-30",
-    "headline": "TikTok Embeds OpenTable Booking in Must Eat",
-    "detail": "TikTok's new dining guide routes reservations directly through OpenTable for select restaurants.",
-    "so_what": "TikTok Must Eat launched Oct 28 in NYC, LA, and SF \u2014 pulling from 40 million posts to surface restaurant recommendations, with OpenTable as the embedded booking layer. TikTok is explicitly positioning this as a Yelp and Google Maps competitor. For ResX: OpenTable just secured a high-intent discovery surface inside the fastest-growing restaurant-discovery platform among under-35 diners. Any venue not on OpenTable loses this booking path entirely. This also raises the stakes on where Resy sits in the discovery-to-booking funnel \u2014 TikTok did not embed Resy."
-  },
-  {
-    "key": "https://www.cnbc.com/2026/10/25/wonder-ipo-texas-automation.html",
-    "date": "2026-10-30",
-    "headline": "Wonder Launches $10 Virtual Restaurant Platform Pre-IPO",
-    "detail": "Wonder Create opens Nov 17; 100 Texas locations planned by end of 2027.",
-    "so_what": "Wonder \u2014 which owns Grubhub, operates 170 food-hall storefronts, and carries a $9B pre-money valuation \u2014 is launching Wonder Create on Nov 17: a $10/month subscription that lets brands and influencers spin up virtual restaurants inside Wonder's physical locations. It is also planning 100 Texas locations by end of 2027 and preparing for a potential IPO. For ResX: Wonder represents a new category of food-tech operator \u2014 vertically integrated, multi-brand, delivery-first, and now building a user-generated restaurant model. As Wonder scales, it will make centralized reservation and waitlist decisions for every brand operating inside its walls. That is a platform-level opportunity, not a venue-by-venue one, and the IPO window makes Q1 2027 the moment its tech stack gets locked."
-  },
-  {
-    "key": "https://www.nrn.com/mergers-acquisitions/dine-brands-global-swallows-a-poison-pill",
-    "date": "2026-10-30",
-    "headline": "Dine Brands Adopts Poison Pill: 1,700 Locations in Play",
-    "detail": "Applebee's/IHOP parent blocked Cobblers Cove and Arkhouse takeover bid Oct 28.",
-    "so_what": "Dine Brands (Applebee's, IHOP, Fuzzy's Taco Shop \u2014 1,700+ locations) adopted a stockholder rights plan after two investment firms accumulated nearly 20% of shares and made an offer at $39/share. If the takeover succeeds, new ownership would inherit tech vendor contracts across the entire franchised system. Applebee's and IHOP both currently run at-table and waitlist operations at franchisee discretion \u2014 a new PE owner rationalizing the stack would consolidate those decisions centrally. This is an early-watch acquisition window. Rights plan expires Oct 27, 2027, giving a 12-month window before any deal must be resolved."
-  },
-  {
-    "key": "https://resy.com/cities/new-york-ny/venues/noury",
-    "date": "2026-10-30",
-    "headline": "Noury SoHo: Halloween Highballs & Handrolls, Oct 31",
-    "detail": "The SoHo Japanese small-plates spot runs a themed Halloween format 5\u201310pm Oct 31, bookable on Resy; specific named event, not a generic party.",
-    "so_what": ""
-  },
-  {
-    "key": "https://www.fancyfeastsupperclub.com/halloween",
-    "date": "2026-10-30",
-    "headline": "Fancy Feast Supper Club's NYC Debut: Halloween at Farm to People",
-    "detail": "Leah Guadagnoli's cult Hudson Valley dinner series makes its first NYC appearance Oct 31 at Farm to People \u2014 multi-course vegetable menu in orange, black, purple; charcoal bread to pumpkin tiramisu.",
-    "so_what": ""
-  },
-  {
-    "key": "https://londontheinside.com/alexandra-palace-fireworks-festival/",
-    "date": "2026-10-30",
-    "headline": "Ally Pally Fireworks & Drone Festival: 50+ Street Food Vendors, Nov 7\u20138",
-    "detail": "Alexandra Palace's Bonfire Night weekend scales up: StrEATlife Village with 50+ food vendors, German Bier Festival in the Great Hall, drone display by Celestial (BGT runners-up), Eats Everything headlining.",
-    "so_what": ""
-  },
-  {
-    "key": "https://london-tv.co.uk/vegan-womens-club-celebrates-world-vegan-day-at-studio-gauthier/",
-    "date": "2026-10-30",
-    "headline": "Vegan Women's Club x Studio Gauthier: Five-Course World Vegan Day Dinner",
-    "detail": "Vegan caviar and vegan brie on the menu; Nov 1, 6\u201310pm at Studio Gauthier, open to non-members; Vegan Women's Club's first anniversary event, already circulating on TikTok.",
-    "so_what": ""
-  },
-  {
     "key": "https://www.rain.xyz/resources/blackbird-launches-flycard-a-rewards-card-for-everywhere-you-dine",
     "date": "2026-11-02",
     "headline": "Blackbird launches FlyCard debit card and Birdie AI agent",
@@ -684,5 +628,68 @@
     "headline": "Claude Ship auto-approves GitHub PRs via policy file",
     "detail": "Three agents review, fix CI, and approve PRs on Team/Enterprise",
     "so_what": "Enable PR Steward on one repo this sprint \u2014 cuts human review wait on AI-written TypeScript"
+  },
+  {
+    "key": "https://competitionandmarkets.blog.gov.uk/2026/11/24/cma-statement-on-uk-launch-of-meta-muse/",
+    "date": "2026-11-30",
+    "headline": "CMA formally applies consumer law to AI agents",
+    "detail": "Nov 24: UK regulator named Meta Muse, secured ToC changes pre-launch",
+    "so_what": "On the day Meta Muse launched in the UK, the CMA, ICO, and FCA all published formal positions asserting that existing UK consumer protection, data protection, and financial services law applies to agentic AI products. The CMA confirmed it had already engaged with Meta pre-launch and secured terms adjustments. It opened a consumer reporting form for Muse and other agents. This is the first time a G7 regulator has formally applied consumer law to a named, live AI agent at the moment of launch \u2014 not in retrospect. For ResX, the implication is concrete: any booking flow, agent integration, or guest-data handling that touches a UK agentic AI connector is now operating under active regulatory scrutiny, not a grace period. The CMA's framing \u2014 that existing rules apply, no new legislation needed \u2014 means enforcement risk is live now."
+  },
+  {
+    "key": "https://www.aol.co.uk/articles/told-never-call-again-ai-080034000.html",
+    "date": "2026-11-30",
+    "headline": "UK restaurants revert to phones as Muse bots swarm",
+    "detail": "Post-Muse-UK-launch, Bouchon Racine and Simpson's abandon online booking",
+    "so_what": "The prior digest flagged US platforms banning AI booking bots. This week that story became a live UK operator behavior story. Named high-profile London venues \u2014 including UK restaurant of the year Bouchon Racine \u2014 are publicly reverting to phone-only reservations days after Meta Muse's UK launch (Nov 24). Resy's bot bans, previously reported in a US context, are now documented as hitting UK venues. This is the enforcement and operator-backlash phase arriving in London, in real time. ResX needs a clear position on how its platform responds when bots generated by consumer AI agents arrive at UK partner restaurants \u2014 and whether its booking flow has any friction that distinguishes bot traffic from real diners."
+  },
+  {
+    "key": "https://www.nrn.com/menu-trends/restaurants-may-be-getting-a-larger-share-of-business-this-thanksgiving",
+    "date": "2026-11-30",
+    "headline": "Thanksgiving restaurant reservations up 12% year-over-year",
+    "detail": "OpenTable data: large-party bookings (6+) up 21% vs. 2025",
+    "so_what": "OpenTable published real booking data showing Thanksgiving 2026 reservations pacing 12% ahead of last year, with parties of six or more up 21% \u2014 and large parties now accounting for nearly a third of all Thanksgiving covers. This is a demand-side signal, not a trend piece. It lands the week after OpenTable launched its private and group dining marketplace and the week after OpenTable announced the me&u acquisition (which adds event management to its stack). The data point is public evidence that group and large-party dining is a structurally growing segment \u2014 not a niche. If ResX is evaluating whether group/event features deserve roadmap priority, this is the number to cite internally."
+  },
+  {
+    "key": "https://www.restaurantnews.com/last-crumb-upper-east-side-new-york-holiday-cookie-gifting-salon-112026/",
+    "date": "2026-11-30",
+    "headline": "Last Crumb's Paramount Cookie Hits UES Gifting Salon",
+    "detail": "\"Ghost of Chocolate Past\" collab with Paramount's Ebenezer: A Christmas Carol (starring Johnny Depp as Scrooge); build-your-own 6- or 12-cookie box at 990 Lexington Ave, Thu\u2013Sun 11am\u2013midnight through Dec 31, ahead of permanent UES store opening in February.",
+    "so_what": ""
+  },
+  {
+    "key": "https://gold-flamingo.com/2026/11/29/whats-on-london-30-november-6-december-2026",
+    "date": "2026-11-30",
+    "headline": "Chocolate Dino Drops 1,000 Free Cookies, National Cookie Day",
+    "detail": "Dino Club members get one free giant cookie each at both SE1 locations (36 Kennington Road and 120 The Cut) from 8am Dec 4, first-come first-served; Dino Club membership is free to join before visiting.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.bleecker.co.uk/news/bleecker-x-dough-hands/",
+    "date": "2026-11-30",
+    "headline": "Bleecker \u00d7 Dough Hands: One-Night Hawaiian Burger, Dec 3",
+    "detail": "Chef Hannah Drye's pizza brand takes over Bleecker Seven Dials; Hawaiian Burger and Margherita Fries, profits to Hackney Foodbank.",
+    "so_what": ""
+  },
+  {
+    "key": "https://botsnbeans.com/news/claude-duet-india-launch-team-beta-35-languages/",
+    "date": "2026-11-30",
+    "headline": "Claude Duet Team beta opens outside US",
+    "detail": "Nov 25: Team plans get public beta; proactive agent monitors 6,000+ connectors",
+    "so_what": "Trial Duet on Team plan this sprint to automate one recurring ops task"
+  },
+  {
+    "key": "https://alphasignal.ai/news/cognition-s-swe-2-1-doubles-coding-scores-and-adds-10x-faster-lightning-variant",
+    "date": "2026-11-30",
+    "headline": "SWE-2.1 Lightning: 10x faster via Cerebras",
+    "detail": "Nov 24: FrontierCode 2.0 score 41.3; Lightning variant runs at 10x speed",
+    "so_what": "If you run Devin on long TypeScript tasks, switch to Lightning for faster iteration"
+  },
+  {
+    "key": "https://aiagentstore.ai/ai-agent-news/this-week",
+    "date": "2026-11-30",
+    "headline": "Tether 0.4.0: replay agent runs, zero API cost",
+    "detail": "Open-source harness replays recorded runs; asserts tools, files, budget",
+    "so_what": "Gate Node agent deploys in CI by replaying traces \u2014 no model spend"
   }
 ]

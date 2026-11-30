@@ -271,20 +271,6 @@
     "merged_from": []
   },
   {
-    "name": "Ludico",
-    "date": "opens Fall 2026",
-    "blurb": "Beefbar team's coastal European concept in Tribeca's former Sarabeth's, with house-made pastas.",
-    "city": "NYC",
-    "website": "https://www.ludico.com",
-    "instagram_handle": "",
-    "instagram_url": "",
-    "source_url": "https://tribecacitizen.com/2026/07/06/sneak-peek-ludico-tribeca/",
-    "category": "watching",
-    "id": "ludico::NYC",
-    "importance_rank": 0,
-    "merged_from": []
-  },
-  {
     "name": "ROAST Shoreditch",
     "date": "opens October 20",
     "blurb": "Borough Market institution's 135-cover second London site inside Virgin Hotels Shoreditch.",
@@ -479,5 +465,33 @@
     "importance_rank": 0,
     "merged_from": [],
     "id": "aba-ra soho::LDN"
+  },
+  {
+    "name": "Le Perroquet",
+    "date": "opens December 2026",
+    "blurb": "Michelin-starred Le Coucou chef Daniel Rose's London debut: an all-day French brasserie inside the new St. Regis Mayfair.",
+    "city": "LDN",
+    "website": "",
+    "instagram_handle": "@leperroquetmayfair",
+    "instagram_url": "https://www.instagram.com/leperroquetmayfair/",
+    "source_url": "https://www.hot-dinners.com/2026061215121/Gastroblog/Latest-news/le-perroquet-st-regis-daniel-rose-mayfair-london-restaurant",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": [],
+    "id": "le perroquet::LDN"
+  },
+  {
+    "name": "Imad's Syrian Kitchen Shoreditch",
+    "date": "opens November 30",
+    "blurb": "Michelin Bib Gourmand Syrian chef Imad Alarnab opens a 71-cover East London outpost with Shoreditch-exclusive dishes.",
+    "city": "LDN",
+    "website": "https://imadssyriankitchen.co.uk",
+    "instagram_handle": "@imadssyriankitchen",
+    "instagram_url": "https://www.instagram.com/imadssyriankitchen/",
+    "source_url": "https://thenudge.com/london-restaurants-opening-soon/",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": [],
+    "id": "imads syrian kitchen shoreditch::LDN"
   }
 ]
