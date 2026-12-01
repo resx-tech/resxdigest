@@ -397,48 +397,6 @@
     "id": "matane::NYC"
   },
   {
-    "name": "Wright Brothers Covent Garden",
-    "date": "opens November 28",
-    "blurb": "Oyster and seafood specialist Wright Brothers takes over the old Margot site.",
-    "city": "LDN",
-    "website": "",
-    "instagram_handle": "@wrightbrosltd",
-    "instagram_url": "https://www.instagram.com/wrightbrosltd/",
-    "source_url": "https://www.hot-dinners.com/2026110415503/Gastroblog/Latest-news/wright-brothers-opening-in-covent-garden",
-    "category": "watching",
-    "id": "wright brothers covent garden::LDN",
-    "importance_rank": 1,
-    "merged_from": []
-  },
-  {
-    "name": "Homer Lobster",
-    "date": "opens December 1",
-    "blurb": "Paris cult lobster-roll specialist opens its first permanent London site in Soho.",
-    "city": "LDN",
-    "website": "",
-    "instagram_handle": "",
-    "instagram_url": "",
-    "source_url": "https://www.hot-dinners.com/2026062615156/Gastroblog/Latest-news/homer-lobster-opening-london-soho",
-    "category": "watching",
-    "id": "homer lobster::LDN",
-    "importance_rank": 2,
-    "merged_from": []
-  },
-  {
-    "name": "Din Tai Fung King's Cross",
-    "date": "opens December 1",
-    "blurb": "Taiwanese xiao long bao chain opens its fifth London site with its first bar programme.",
-    "city": "LDN",
-    "website": "",
-    "instagram_handle": "",
-    "instagram_url": "",
-    "source_url": "https://www.hot-dinners.com/2026090215338/Gastroblog/Latest-news/din-tai-fung-kings-cross-opening-london",
-    "category": "watching",
-    "id": "din tai fung kings cross::LDN",
-    "importance_rank": 3,
-    "merged_from": []
-  },
-  {
     "name": "Coniglio's Di Napoli",
     "date": "opens Winter 2026",
     "blurb": "Red-sauce Italian from Lucky Charlie's owner Nino Coniglio, with coal-oven pizza and bone-in chicken parm.",
@@ -493,5 +451,64 @@
     "importance_rank": 0,
     "merged_from": [],
     "id": "imads syrian kitchen shoreditch::LDN"
+  },
+  {
+    "name": "Ramirez al Carb\u00f3n",
+    "date": "opens December 3",
+    "blurb": "Charcoal grill spinoff from the NYT-listed Taqueria Ramirez team, in Carroll Gardens.",
+    "city": "NYC",
+    "website": "",
+    "instagram_handle": "",
+    "instagram_url": "",
+    "source_url": "",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": [
+      "ramirez al carb\u00f3n::NYC",
+      "https://markedbymorgan.substack.com/p/this-week-in-nyc-marked-770"
+    ],
+    "id": "ramirez al carb\u00f3n::NYC"
+  },
+  {
+    "name": "Liman",
+    "date": "opens December 3",
+    "blurb": "Big Has's debut: Turkish-Cypriot coal-fired mangal grill serving kebabs, sheftalia and BYO.",
+    "city": "LDN",
+    "website": "",
+    "instagram_handle": "@limanlondon",
+    "instagram_url": "https://www.instagram.com/limanlondon/",
+    "source_url": "https://www.hot-dinners.com/2026111315524/Gastroblog/Latest-news/big-has-restaurant-green-lanes-london",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": [],
+    "id": "liman::LDN"
+  },
+  {
+    "name": "Tiernan & Sons F\u00f3id\u00edn Meara",
+    "date": "opens December 3",
+    "blurb": "Lee Tiernan's London Irish shebeen: Irish stew, Guinness on tap, glazed ham.",
+    "city": "LDN",
+    "website": "",
+    "instagram_handle": "@tiernan_and_sons",
+    "instagram_url": "https://www.instagram.com/tiernan_and_sons/",
+    "source_url": "https://www.hot-dinners.com/2026111915540/Gastroblog/Latest-news/tiernan-sons-highbury-islington-black-axe-mangal-reopening",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": [],
+    "id": "tiernan & sons f\u00f3id\u00edn meara::LDN"
+  },
+  {
+    "name": "Han & Han",
+    "date": "opens December 2026",
+    "blurb": "Ex-Hakkasan chef Jeff Tan: 40-cover modern Chinese tasting menus, 36-hour Peking duck.",
+    "city": "LDN",
+    "website": "",
+    "instagram_handle": "@hannhanrestaurant_london",
+    "instagram_url": "https://www.instagram.com/hannhanrestaurant_london/",
+    "source_url": "https://www.hot-dinners.com/2026101215443/Gastroblog/Latest-news/han-han-chinese-restaurant-jeff-tan-opening-belgravia",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": [],
+    "id": "han & han::LDN"
   }
 ]

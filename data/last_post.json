@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
-  "status": "running",
+  "status": "completed",
   "run_id": "46556990828",
   "trigger": "scheduled",
-  "started_at": "2026-12-01T01:54:27.956838+00:00"
+  "posted_at": "2026-12-01T02:03:20.734415+00:00"
 }

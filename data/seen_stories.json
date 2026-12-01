@@ -691,5 +691,68 @@
     "headline": "Tether 0.4.0: replay agent runs, zero API cost",
     "detail": "Open-source harness replays recorded runs; asserts tools, files, budget",
     "so_what": "Gate Node agent deploys in CI by replaying traces \u2014 no model spend"
+  },
+  {
+    "key": "https://aiweekly.co/alerts/meta-muse-bots-push-uk-restaurants-back-to-phone-bookings",
+    "date": "2026-12-01",
+    "headline": "Meta Muse UK Launch Triggers Resy Bot Ban and Jeremy King Phone-Only Pivot",
+    "detail": "Four days after Meta switched Muse on for UK adults (Nov 24), Bouchon Racine \u2014 reigning UK restaurant of the year \u2014 went phone-only. Resy banned bots after 4 Charles Prime Rib logged ~200 API requests/hour around the clock, with bursts of 200\u2013375 at 9am; multiple accounts banned. Jeremy King (Simpson's in the Strand, Arlington, The Park) is going 'more analogue,' warning he'll 'return to managing without' digital if it conspires against him. OpenTable is a named Muse UK launch partner, giving it an incentive to solve verified-agent access in ways that entrench its own agent while blocking competitors.",
+    "so_what": "This is the first public quantification of bot-attack volume on a reservation platform: 200 API requests/hour is not a nuisance \u2014 it is a DDoS-class load on a single restaurant's availability endpoint. For ResX, this is a concrete engineering benchmark: does your booking flow have rate-limiting per session, per IP, and per restaurant endpoint that would catch this pattern before it degrades availability for real guests? Jeremy King operates three high-profile London dining rooms; his public withdrawal from digital platforms at December peak is not a one-restaurant protest \u2014 every reservation that moves to the phone is inventory ResX cannot see, cannot surface, and cannot help fill. If this pattern spreads to even a handful of comparable operators, it represents a structural shrinkage in addressable bookable inventory in London. ResX needs a position on what it offers operators who are actively looking for a reason to stay digital \u2014 human-verified booking, bot-detection guarantees, or operator-side controls that give them back the discretion they feel they've lost. OpenTable being a named Muse partner means it has an incentive to solve this in ways that entrench its own agent access while blocking competitors."
+  },
+  {
+    "key": "https://www.linkedin.com/company/blackbirdlabsinc",
+    "date": "2026-12-01",
+    "headline": "Blackbird launches NYC Breakfast Club, sells out in 14 hours",
+    "detail": "$60/year pass: free coffee at 6 NYC spots, 5,000 $FLY, members-only events.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.restaurantonline.co.uk/Article/2026/11/26/tom-barton-departs-honest-burgers/",
+    "date": "2026-12-01",
+    "headline": "Honest Burgers co-founder Barton exits, next move unannounced",
+    "detail": "Tom Barton resigned Honest Group directorship in June; group has 45 UK sites; next project unknown.",
+    "so_what": "Barton built Honest Burgers from a Brixton Village stall to a 45-site UK casual-dining brand. Founders who exit with capital and operator credibility typically resurface with a new concept within 12\u201318 months \u2014 and new concepts make early platform decisions before they have booking inertia. His next move is unannounced, which makes this a watch item: if Barton launches something in London, that is a founder-led independent group with no legacy reservation contract, and an early conversation is worth having. The departure also leaves Honest Burgers without either of its co-founders in operational roles \u2014 worth watching whether the group accelerates or rationalises its estate, which affects booking volume on whatever platforms it uses."
+  },
+  {
+    "key": "https://markedbymorgan.substack.com/p/this-week-in-nyc-marked-770",
+    "date": "2026-12-01",
+    "headline": "Nine Chefs, One Hanukkah Sufganiyot Box, Brooklyn",
+    "detail": "Fan-Fan Doughnuts \u00d7 The Great Nosh; nine different chef flavors, pickup through Dec 13.",
+    "so_what": ""
+  },
+  {
+    "key": "https://ir.deckers.com/news-events/press-releases/detail/669/ugg-bloomingdales-bring-fashion-food-self-expression-to-the-holidays-with-ugg-parlor-at-forty-carrots",
+    "date": "2026-12-01",
+    "headline": "UGG \u00d7 Baraghani Takes Over Forty Carrots Froyo Counter",
+    "detail": "Two bespoke UGGingerbread froyo flavors; Nightcap with dark rum NYC-exclusive only.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.cityam.com/londons-best-festive-menus-events-and-restaurants-for-december/",
+    "date": "2026-12-01",
+    "headline": "Grillbird Runs Three-Week Ramen Residency at Jazu Deptford",
+    "detail": "Chef Ben Smith serves ramen, chicken liver mousse, trout roe eggs; runs all December.",
+    "so_what": ""
+  },
+  {
+    "key": "https://forum.cursor.com/t/cursor-is-now-grok-build/179623",
+    "date": "2026-12-01",
+    "headline": "Cursor is now Grok Build, Dec 7",
+    "detail": "SpaceX rebrands Cursor; rewrites Agents Window, adds multiplayer Projects.",
+    "so_what": "Update @Cursor to @Build in your GitHub and Slack automations before Dec 7 or integrations break."
+  },
+  {
+    "key": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "date": "2026-12-01",
+    "headline": "Anthropic next Claude delayed to January",
+    "detail": "Pretraining pushed 6 weeks; 100+ engineers shifted to safety/security.",
+    "so_what": "No new Anthropic model before January \u2014 stop waiting, ship now on current Claude APIs."
+  },
+  {
+    "key": "https://www.ricursive.com/ripple",
+    "date": "2026-12-01",
+    "headline": "Ripple-65B: open-weight coding model, Apache 2.0",
+    "detail": "65B dense model, 80.5 TerminalBench score, $32M build cost, self-hosted.",
+    "so_what": "Run Ripple locally via Ollama for TypeScript agent tasks \u2014 zero API cost, no data leaves your infra."
   }
 ]
