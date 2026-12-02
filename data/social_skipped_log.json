@@ -1,111 +1,5 @@
 [
   {
-    "date": "2026-10-27",
-    "subject": "Dishoom Borough opening",
-    "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/new-london-restaurants-opening-in-october-2026",
-    "reason": "opened oct 12/21, approaching 14-day staleness window; not a tracked ResX spot; no single post permalink found",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-10-27",
-    "subject": "World Vegan Day Nov 1 tie-ins",
-    "url": "https://london-tv.co.uk/vegan-womens-club-celebrates-world-vegan-day-at-studio-gauthier/",
-    "reason": "no tracked ResX spot confirmed doing a specific World Vegan Day special \u2014 only generic vegan restaurant roundups and a niche women's club event found; instructions say skip generic tie-ins when nothing specific at a real venue",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-10-27",
-    "subject": "PAM Farringdon first review",
-    "url": "https://www.hot-dinners.com/Gastroblog/Test-drive/pam-restaurant-review-farringdon-thai-london",
-    "reason": "compelling london opening (karla knowles, ex-kiln) but the summer pop-up moment was already featured; first review is strong but crowded out by stronger day-one items today; revisit next run if post appears",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-10-27",
-    "subject": "RYE SoHo $60 sourdough viral",
-    "url": "https://www.complex.com/life/a/markelibert/nyc-food-reviewer-50-dollar-drink-viral",
-    "reason": "same Sober Facts article \u2014 RYE video was posted sept 30 (27 days ago), outside 14-day freshness window; covered under the fresher oct 21 coffee video instead",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-10-27",
-    "subject": "Yume Ga Arukara Japanese udon NYC",
-    "url": "https://diningout.com/new-york/nyc-bar-restaurant-openings-oct21-2026",
-    "reason": "roundup source only; no single-subject article or IG post found; not a tracked ResX spot",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-10-29",
-    "subject": "west village famous halloween",
-    "url": "https://www.instagram.com/westvillagefamous/p/DeosWcGRhJN/",
-    "reason": "no_usable_link",
-    "detail": "no valid post permalink and no single-subject editorial lead (roundup/guide URLs rejected)",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-10-29",
-    "subject": "heytea Gelato Lab+ Union Square NYC",
-    "url": "https://diningout.com/new-york/nyc-bar-restaurant-openings-oct28-2026",
-    "reason": "No verified IG permalink found; source is a roundup article (auto-drop as lead per rules); would need a single-subject article or direct post",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-10-29",
-    "subject": "GIUK Korean-American restaurant opens Flatiron Oct 27",
-    "url": "https://diningout.com/new-york/nyc-bar-restaurant-openings-oct28-2026",
-    "reason": "Gorgeous food visuals but only source is roundup article (auto-drop as lead); no verified IG permalink extracted",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-10-29",
-    "subject": "Delphine French brasserie opens NoMad today (Oct 29) in old Breslin space",
-    "url": "https://diningout.com/new-york/nyc-bar-restaurant-openings-oct28-2026",
-    "reason": "Opening day is today \u2014 very timely \u2014 but only source is roundup article (auto-drop); no single-subject article or verified IG post found",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-10-29",
-    "subject": "The Mandrake Dante's Inferno Halloween LDN",
-    "url": "https://foodnetwork.co.uk/articles/food-events-for-halloween-in-london",
-    "reason": "Reel shortcode Dc1GJsDoBNS suggests older post (Dc prefix = 2023-era); tasting menu already sold out so no booking utility for ResX audience; dropped",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-10-29",
-    "subject": "PAM by Karla Knowles Clerkenwell opening",
-    "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/new-london-restaurants-opening-in-october-2026",
-    "reason": "Opening date unconfirmed (may slip to November); no verified post or specific new content found",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-10-29",
-    "subject": "Bunso Filipino pizza/bakery Kentish Town",
-    "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/new-london-restaurants-opening-in-october-2026",
-    "reason": "Opened Oct 13 \u2014 16 days ago, outside freshness window; no verified recent post found",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-10-29",
-    "subject": "Sober Facts $47 Arcane Estate coffee viral TikTok",
-    "url": "https://www.complex.com/life/a/markelibert/nyc-food-reviewer-50-dollar-drink-viral",
-    "reason": "Already featured in dedup \u2014 moment listed as 'sober facts viral $47 arcane estate coffee west village tiktok october 2026'",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-10-29",
-    "subject": "Wagtail Surrealist Halloween Soir\u00e9e LDN",
-    "url": "https://foodnetwork.co.uk/articles/food-events-for-halloween-in-london",
-    "reason": "Included in POST_IDEA instead of as standalone repost to avoid LDN Halloween oversaturation; strong as part of carousel",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-10-29",
-    "subject": "World Vegan Day Nov 1 specific venue specials",
-    "url": null,
-    "reason": "No specific venue in NYC or London found doing a named Vegan Day special/collab/limited menu; generic tie-in avoided per instructions",
-    "source_type": "researched"
-  },
-  {
     "date": "2026-11-03",
     "subject": "Lunette, St Clement Hotel London",
     "url": "https://www.hot-dinners.com/Gastroblog/Test-drive/lunette-restaurant-review-florence-knight-st-clement-hotel",
@@ -478,6 +372,94 @@
     "url": "https://www.hot-dinners.com/2026092115380/Gastroblog/Latest-news/braai-bird-kudu-rotisserie-chicken-nunhead-south-london-restaurant",
     "reason": "diversity_cap",
     "detail": "already have an item from account 'hotdinners' in this digest",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-02",
+    "subject": "Liman / Big Has",
+    "url": "https://www.instagram.com/hasansemay/",
+    "reason": "no_usable_link",
+    "detail": "no valid post permalink and no single-subject editorial lead (roundup/guide URLs rejected)",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-02",
+    "subject": "Yume Ga Arukara NYC",
+    "url": "https://www.theinfatuation.com/new-york/guides/best-new-new-york-restaurants-hit-list",
+    "reason": "no_usable_link",
+    "detail": "no valid post permalink and no single-subject editorial lead (roundup/guide URLs rejected)",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-02",
+    "subject": "Tiernan & Sons F\u00f3id\u00edn Meara",
+    "url": "https://www.instagram.com/tiernan_and_sons/",
+    "reason": "stale_content",
+    "detail": "posted_days_ago=999 \u2014 older than the 14-day freshness window (or undated)",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-02",
+    "subject": "Alley Cats Battersea opening",
+    "url": "https://www.gold-flamingo.com/2026/11/27/restaurants-bars-opening-london-december-2026/",
+    "reason": "stale_content",
+    "detail": "posted_days_ago=999 \u2014 older than the 14-day freshness window (or undated)",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-02",
+    "subject": "Homer Lobster Soho opening",
+    "url": "https://www.chattingfood.com/post/hot-new-restaurant-openings-and-news-december-2026",
+    "reason": "Opened Dec 1 \u2014 good concept (Parisian lobster rolls, caviar upgrade) but already a day old, no verified IG post permalink found, and the opening-day wave has passed. Liman is a stronger debut moment.",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-02",
+    "subject": "Caravan Southbank flagship opening",
+    "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/new-london-restaurants-opening-in-december-2026",
+    "reason": "Opens Dec 3 and is the largest Caravan yet (8,500 sq ft, two railway arches) but Caravan is a known chain brand \u2014 too corporate/familiar for ResX's downtown cool audience. Liman and Tiernan & Sons are sharper.",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-02",
+    "subject": "Din Tai Fung King's Cross opening",
+    "url": "https://www.gold-flamingo.com/2026/11/27/restaurants-bars-opening-london-december-2026/",
+    "reason": "Major chain opening, not on-brand for ResX's independent/cool restaurant identity. Very shareable with tourists but wrong vibe for the 25-35 downtown audience.",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-02",
+    "subject": "National Cookie Day chain deals (Crumbl, Panera, Subway)",
+    "url": "https://thefrugaler.com/national-cookie-day-2026/",
+    "reason": "All deals are national chains with no downtown cool or NYC/London scene relevance. Harry Potter Shop free cookie is fun but too tourist-y. Lungi's pop-up is the only genuinely on-brand cookie moment.",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-02",
+    "subject": "B. Penhale Farringdon opening",
+    "url": "https://www.chattingfood.com/post/hot-new-restaurant-openings-and-news-december-2026",
+    "reason": "Interesting concept (nostalgic British/Irish regional cooking, Camille team) but Smoked Jellied Eel and Pigeon Pie don't stop the scroll for a 25-35 NYC/London going-out audience. Lacks FOMO visual hook.",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-02",
+    "subject": "Bancone Oxford Street 7th location",
+    "url": "https://www.gold-flamingo.com/2026/11/27/restaurants-bars-opening-london-december-2026/",
+    "reason": "Established pasta chain opening another site \u2014 no specific new dish or viral moment, too routine for ResX.",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-02",
+    "subject": "Mum's crumble shop Nolita NYC",
+    "url": "https://www.theinfatuation.com/new-york/guides/new-nyc-restaurants-openings",
+    "reason": "Listed on Infatuation openings page but no Hit List addition yet, no verified social post, and crumble is a less visually arresting hook than the udon queue or other moments today.",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-02",
+    "subject": "God Save The Pizza Soho \u00a31 pizzas Dec 7\u201310",
+    "url": "https://www.gold-flamingo.com/2026/11/27/restaurants-bars-opening-london-december-2026/",
+    "reason": "Opens Dec 7 \u2014 not today (Dec 2) and the \u00a31 pizza deal doesn't start until then. Would be a stronger pick on Dec 7. Alley Cats opening and free pizza offer is more immediately timely.",
     "source_type": "researched"
   }
 ]
