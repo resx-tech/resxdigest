@@ -1,82 +1,5 @@
 [
   {
-    "key": "https://www.rain.xyz/resources/blackbird-launches-flycard-a-rewards-card-for-everywhere-you-dine",
-    "date": "2026-11-02",
-    "headline": "Blackbird launches FlyCard debit card and Birdie AI agent",
-    "detail": "Visa-backed debit card earns $FLY at any restaurant; Birdie books via Resy/OpenTable.",
-    "so_what": ""
-  },
-  {
-    "key": "https://blog.resy.com/2026/10/beli-restaurants-new-york/",
-    "date": "2026-11-02",
-    "headline": "Beli partners with Resy for NYC restaurant rankings",
-    "detail": "New Resy partnership surfaces Beli's top-rated NYC restaurants with direct booking links.",
-    "so_what": ""
-  },
-  {
-    "key": "https://heat.com/news/dorsia-and-the-miami-heat-announce-the-dorsia-club-at-kaseya-center",
-    "date": "2026-11-02",
-    "headline": "Dorsia signs five-year Miami Heat partnership",
-    "detail": "Named official hospitality tech partner; The Dorsia Club opens at Kaseya Center this season.",
-    "so_what": ""
-  },
-  {
-    "key": "https://www.morningadvertiser.co.uk/Article/2026/10/22/pubs-hit-by-designmynight-booking-system-outage/",
-    "date": "2026-11-02",
-    "headline": "DesignMyNight / Access Collins outage hits UK pubs",
-    "detail": "Platform outage Oct 22 left Fuller's, Young's, Urban Pubs unable to access or take bookings.",
-    "so_what": ""
-  },
-  {
-    "key": "https://londonist.com/london/food-and-drink/bompas-parr-gastrolabe-space-house",
-    "date": "2026-11-02",
-    "headline": "Bompas & Parr's Revolving Dinner Sells Bonfire Night Views",
-    "detail": "51-seat rotating table, 14 floors up at Space House Holborn; runs Nov 3\u20138, \u00a378pp.",
-    "so_what": ""
-  },
-  {
-    "key": "https://www.londonpartyboats.co.uk/packages/ticket-details?event=bonfire-night-on-the-thames-207",
-    "date": "2026-11-02",
-    "headline": "Bonfire Night on the Thames: \u00a350 Boat Dinner, Battersea Fireworks",
-    "detail": "Onyx of London cruise, Festival Pier Nov 7, 7:15\u201310:15pm; hot buffet and DJ included.",
-    "so_what": ""
-  },
-  {
-    "key": "https://www.timeout.com/london/news/legendary-cafe-london-selfridges-collaboration-christmas-102626",
-    "date": "2026-11-02",
-    "headline": "E Pellicci Lands at Selfridges Brass Rail Through Christmas",
-    "detail": "Bethnal Green caf\u00e9's Big Bang Ciabatta and ragu pasta now on Oxford Street; live Nov 2.",
-    "so_what": ""
-  },
-  {
-    "key": "https://www.experimentalgroup.com/new-york/experimental-cocktail-club-nyc",
-    "date": "2026-11-02",
-    "headline": "Duch\u00eane Takes Over Experimental's Three NYC Bars",
-    "detail": "Le Ch\u00eane chef debuts French menus at ECC + La Compagnie Flatiron/Centre St Nov 8.",
-    "so_what": ""
-  },
-  {
-    "key": "https://techcrunch.com/2026/09/29/openai-gives-codex-reusable-cloud-environments-that-work-across-devices/",
-    "date": "2026-11-02",
-    "headline": "Codex Cloud runs tasks while laptop is off",
-    "detail": "Persistent cloud envs with your repo and dependencies; Security Cloud scans GitHub on schedule.",
-    "so_what": "Set up one Codex Cloud env with your RN/Node/Firebase repo \u2014 delegate overnight TypeScript refactors and Firebase security audits without a machine running."
-  },
-  {
-    "key": "https://techcrunch.com/2026/10/26/anthropics-ipo-filing-reveals-its-strategy-for-keeping-enterprise-customers-hooked/",
-    "date": "2026-11-02",
-    "headline": "Anthropic S-1: Claude Code users spend 20\u00d7 more",
-    "detail": "SEC filing confirms Code users are Anthropic's highest-value enterprise tier.",
-    "so_what": "Add Claude Code to your Codex workflow now \u2014 Anthropic will prioritise it above all other tooling."
-  },
-  {
-    "key": "https://agent.minimax.io/tools/m3.1-flash",
-    "date": "2026-11-02",
-    "headline": "MiniMax M3.1 Flash: 70% cheaper agentic task costs",
-    "detail": "Oct 19 GA release cuts per-task cost from $0.51 to $0.22; 3\u00d7 faster inference.",
-    "so_what": "Route Node agent coding calls to M3.1 Flash via MiniMax API today \u2014 $0.15/$0.60 per million, no quality trade-off on coding tasks."
-  },
-  {
     "key": "https://www.androidauthority.com/resy-partial-outage-nov-2026-3732111/",
     "date": "2026-11-06",
     "headline": "Resy partial outage hits all services Nov 5",
@@ -754,5 +677,117 @@
     "headline": "Ripple-65B: open-weight coding model, Apache 2.0",
     "detail": "65B dense model, 80.5 TerminalBench score, $32M build cost, self-hosted.",
     "so_what": "Run Ripple locally via Ollama for TypeScript agent tasks \u2014 zero API cost, no data leaves your infra."
+  },
+  {
+    "key": "https://www.americanexpress.com/en-us/newsroom/company-financial-news/amex-thefork-acquisition-completed/",
+    "date": "2026-12-04",
+    "headline": "TheFork acquisition by Amex officially closed",
+    "detail": "Nov 1 close confirmed via SEC 8-K; Amex now owns 50,000-venue European platform.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.blackbird.xyz/news/flycard-brings-blackbird-rewards-to-every-restaurant",
+    "date": "2026-12-04",
+    "headline": "Blackbird renames FlyCard to Blackbird Rewards card",
+    "detail": "FlyCard rebranded in December 2026; live 5% back campaign runs all month.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.quandoo.fi/important-update",
+    "date": "2026-12-04",
+    "headline": "Quandoo platform fully offline December 31",
+    "detail": "Site now shows complete closure notice; all bookings ended Oct 1; infrastructure down Dec 31.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.prnewswire.com/news-releases/hosties-2026-state-of-the-restaurant-guest-report-302954158.html",
+    "date": "2026-12-04",
+    "headline": "Hostie publishes first State of the Restaurant Guest Report",
+    "detail": "Dec 1 report: 56% of diners accept AI answers; draws on 300K reservations, 4.6M conversations.",
+    "so_what": ""
+  },
+  {
+    "key": "https://cybersixt.com/originals/formitable-data-breach",
+    "date": "2026-12-04",
+    "headline": "Zenchef/Formitable reservation data breach, phishing wave",
+    "detail": "Hackers accessed guest data across 36,000-restaurant platform; WhatsApp deposit scams followed.",
+    "so_what": "A reservation platform breach just demonstrated the exact attack vector every platform holding diner PII needs to have an answer for: stolen booking data (name, restaurant, date) is enough to run a convincing payment-phishing campaign. Zenchef confirmed unauthorized access but has not disclosed scope, timing, or how many restaurants are affected \u2014 including venues that already switched providers but whose historical data was not purged. For ResX, two questions are live: (1) What is ResX's data-retention and deletion policy for venues that churn off the platform? Legacy data is exactly what was compromised here. (2) If ResX stores guest reservation data, what is the incident-response playbook if that data is exfiltrated and used to contact diners directly? This is no longer a theoretical risk \u2014 it happened this week at scale, to a named European platform, at Michelin-starred venues."
+  },
+  {
+    "key": "https://www.chicago.gov/city/en/depts/mayor/press_room/press_releases/2026/december/grubhub-settlement-restitution.html",
+    "date": "2026-12-04",
+    "headline": "Grubhub settles Chicago listing lawsuit for $17.5M",
+    "detail": "City suit over unauthorized restaurant listings and hidden fees resolved; consent now required.",
+    "so_what": "The settlement codifies in a binding legal agreement what Chicago restaurants have argued since 2021: listing a restaurant on a delivery or discovery platform without consent is actionable. The consent requirement is now enforceable against Grubhub in Chicago \u2014 and sets a template other cities or states can follow. For ResX, the relevance is upstream: any surface (reservation widget, discovery listing, AI connector) that surfaces a restaurant's availability without an explicit opt-in agreement is operating in the same legal territory that just cost Grubhub $17.5M. As AI agents begin surfacing restaurant inventory across third-party products (Meta Muse, ChatGPT, etc.), the question of which platform holds the consent relationship becomes a legal, not just a commercial, question."
+  },
+  {
+    "key": "https://www.hospitalitynet.org/news/4135824/toasts-2026-restaurant-reservation-trends-solo-dining-up-25-and-6-pm-and-saturdays-remain-primetime",
+    "date": "2026-12-04",
+    "headline": "Toast Q3 data: solo reservations up 25%, 40% same-day",
+    "detail": "Toast Tables reports solo bookings +25% YoY; 40% of all reservations made day-of.",
+    "so_what": "Toast has 189,000 restaurant locations and is now publishing reservation-behavior data that directly competes with the kind of market intelligence OpenTable and Resy use to shape product decisions and operator pitches. The specific numbers matter: 40% of reservations made same-day means discovery-to-booking latency is short, which strengthens the case for real-time availability surfaces (AI agents, map integrations, in-app prompts). Solo dining up 25% is a product signal \u2014 counter seats, bar reservations, and single-cover optimization are under-served by most reservation UIs. If ResX is building or pitching features around booking flow conversion, these are the external benchmarks to cite and design against."
+  },
+  {
+    "key": "https://www.nrn.com/independent-restaurants/cote-korean-steakhouse-operator-simon-kim-opens-sushi-yoshitake-in-new-york-city",
+    "date": "2026-12-04",
+    "headline": "Sushi Yoshitake NYC opens; $550 omakase booked out",
+    "detail": "Three-Michelin-star Tokyo chef opens at 550 Madison inside Simon Kim's group; sold out day one.",
+    "so_what": "Sushi Yoshitake is a prepaid, fixed-cover, timed-seating restaurant \u2014 the exact format where reservation infrastructure is not a convenience but the entire guest acquisition and revenue model. It opened inside an existing Gracious Hospitality Management building that already runs Cote 550 and Bar Chimera, which means Simon Kim's group now operates three distinct reservation products (walk-in steakhouse, bar, prepaid omakase) under one roof with different demand profiles. The fact that it booked out through year-end on day one is a supply-constraint signal in the ultra-premium segment. For ResX, this is a concrete case study: a new high-revenue, prepaid concept in Midtown with no legacy reservation contract, owned by an operator who already manages multi-concept complexity. Early conversations with operators in this tier are worth initiating before they default to Tock or Resy for the prepaid infrastructure."
+  },
+  {
+    "key": "https://markedbymorgan.substack.com/p/this-week-in-nyc-marked-770",
+    "date": "2026-12-04",
+    "headline": "Noma Projects Invades NYC Across Five Venues",
+    "detail": "Wildair, Red Hook Tavern, Los Tacos No. 1, Gem Home, Seed Library all running Noma specials through Dec 6.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.timeout.com/newyork/news/a-world-famous-london-bakery-will-open-its-first-ever-u-s-storefront-on-the-upper-east-side-081926",
+    "date": "2026-12-04",
+    "headline": "Bread Ahead's First US Store Opens UES",
+    "detail": "Borough Market cult bakery opened Dec 2 at 1571 2nd Ave; cr\u00e8me br\u00fbl\u00e9e doughnuts, $150 baking classes.",
+    "so_what": ""
+  },
+  {
+    "key": "https://sainttuesdaynyc.com/maccabee-bar",
+    "date": "2026-12-04",
+    "headline": "Maccabee Bar \u00d7 Breads Bakery Under Walker Hotel Tribeca",
+    "detail": "Hanukkah pop-up at Saint Tuesday; Ocho Kandelikas cocktails, Breads Bakery sufganiyot through Dec 12.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.londonxlondon.com/pizza-pilgrims-pho-hangover-phizza/",
+    "date": "2026-12-04",
+    "headline": "Pizza Pilgrims \u00d7 Pho: Hangover Phizza, One Week Only",
+    "detail": "72-hour dough + 12-hr pho beef broth pizza, \u00a315; Dean St, Liverpool St, Victoria, Dec 7\u201313.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.theupcoming.co.uk/2026/11/18/kitchen-at-holmes-and-la-fromagerie-team-up-for-alpine-winter-terrace-truffle-menu-and-rooftop-cinema-in-marylebone/",
+    "date": "2026-12-04",
+    "headline": "Kitchen at Holmes \u00d7 La Fromagerie: Alpine Fondue, Rooftop Cinema",
+    "detail": "Truffle tartiflette + cheese fondue menu; \u00a375/head includes film; Thu\u2013Sun through Dec 20.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.testingcatalog.com/amazon-releases-ergo-open-weights-model-for-coding-agents/",
+    "date": "2026-12-04",
+    "headline": "Amazon Ergo: open-weight coding model ships",
+    "detail": "1.1T-param MoE model, $1/$3 per 1M tokens on Bedrock",
+    "so_what": "Call Ergo via OpenRouter today \u2014 cuts Node agent API cost vs. closed models"
+  },
+  {
+    "key": "https://firebase.google.com/docs/ai-logic/faq-and-troubleshooting",
+    "date": "2026-12-04",
+    "headline": "Firebase Gemini 2.5 silently reroutes, breaks params",
+    "detail": "Dec 1: 2.5-pro routes to 3.8-flash; thinking_budget breaks",
+    "so_what": "Grep Firebase AI Logic calls for gemini-2.5 strings and pin to 3.8-flash now"
+  },
+  {
+    "key": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+    "date": "2026-12-04",
+    "headline": "LangSmith Engine Goals: agents self-improve via Slack",
+    "detail": "Set natural-language goal; Engine mines traces, recommends fixes",
+    "so_what": "Set 'reduce booking agent errors' as a goal \u2014 Engine files fix recommendations automatically"
   }
 ]

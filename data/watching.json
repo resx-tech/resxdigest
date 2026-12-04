@@ -470,34 +470,6 @@
     "id": "ramirez al carb\u00f3n::NYC"
   },
   {
-    "name": "Liman",
-    "date": "opens December 3",
-    "blurb": "Big Has's debut: Turkish-Cypriot coal-fired mangal grill serving kebabs, sheftalia and BYO.",
-    "city": "LDN",
-    "website": "",
-    "instagram_handle": "@limanlondon",
-    "instagram_url": "https://www.instagram.com/limanlondon/",
-    "source_url": "https://www.hot-dinners.com/2026111315524/Gastroblog/Latest-news/big-has-restaurant-green-lanes-london",
-    "category": "watching",
-    "importance_rank": 0,
-    "merged_from": [],
-    "id": "liman::LDN"
-  },
-  {
-    "name": "Tiernan & Sons F\u00f3id\u00edn Meara",
-    "date": "opens December 3",
-    "blurb": "Lee Tiernan's London Irish shebeen: Irish stew, Guinness on tap, glazed ham.",
-    "city": "LDN",
-    "website": "",
-    "instagram_handle": "@tiernan_and_sons",
-    "instagram_url": "https://www.instagram.com/tiernan_and_sons/",
-    "source_url": "https://www.hot-dinners.com/2026111915540/Gastroblog/Latest-news/tiernan-sons-highbury-islington-black-axe-mangal-reopening",
-    "category": "watching",
-    "importance_rank": 0,
-    "merged_from": [],
-    "id": "tiernan & sons f\u00f3id\u00edn meara::LDN"
-  },
-  {
     "name": "Han & Han",
     "date": "opens December 2026",
     "blurb": "Ex-Hakkasan chef Jeff Tan: 40-cover modern Chinese tasting menus, 36-hour Peking duck.",
@@ -510,5 +482,33 @@
     "importance_rank": 0,
     "merged_from": [],
     "id": "han & han::LDN"
+  },
+  {
+    "name": "Chez Wan",
+    "date": "opens January 2027",
+    "blurb": "Tempo team's 20-seat Chinese-Vietnamese wine bar with cult natural wines, Dalston.",
+    "city": "LDN",
+    "website": "https://www.chezwan.co.uk",
+    "instagram_handle": "",
+    "instagram_url": "",
+    "source_url": "https://thenudge.com/chez-wan/",
+    "category": "watching",
+    "id": "chez wan::LDN",
+    "importance_rank": 1,
+    "merged_from": []
+  },
+  {
+    "name": "Anois",
+    "date": "opens mid-January 2027",
+    "blurb": "Paddy Maher's Irish-Asian debut in Brixton Village, backed by Robin Gill.",
+    "city": "LDN",
+    "website": "https://www.anois.co.uk",
+    "instagram_handle": "",
+    "instagram_url": "",
+    "source_url": "",
+    "category": "watching",
+    "id": "anois::LDN",
+    "importance_rank": 2,
+    "merged_from": []
   }
 ]
