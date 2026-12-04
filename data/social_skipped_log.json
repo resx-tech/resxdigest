@@ -1,70 +1,5 @@
 [
   {
-    "date": "2026-11-03",
-    "subject": "Lunette, St Clement Hotel London",
-    "url": "https://www.hot-dinners.com/Gastroblog/Test-drive/lunette-restaurant-review-florence-knight-st-clement-hotel",
-    "reason": "stale_content",
-    "detail": "posted_days_ago=999 \u2014 older than the 14-day freshness window (or undated)",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-03",
-    "subject": "Elezar Mayfair Crypt chophouse",
-    "url": "https://www.hot-dinners.com/2026101215438/Gastroblog/Latest-news/elezar-zelman-chophouse-mayfair-crypt-opening",
-    "reason": "stale_content",
-    "detail": "posted_days_ago=999 \u2014 older than the 14-day freshness window (or undated)",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-03",
-    "subject": "Iara LES Brazilian restaurant",
-    "url": "https://www.diningandcooking.com/2878481/the-best-new-restaurants-in-nyc-november-2026-update/",
-    "reason": "No post permalink retrievable and no verified Instagram account found; would be a roundup-sourced lead only which is auto-drop. Strong content but would need a direct post or single-subject article to ship.",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-03",
-    "subject": "Bar \u00e0 Part West Village (Zimmi's sibling)",
-    "url": "https://www.diningandcooking.com/2878481/the-best-new-restaurants-in-nyc-november-2026-update/",
-    "reason": "Only surfaced via roundup (Grub Street Nov update); no verified standalone article or post permalink retrieved. Cannot ship from a roundup lead.",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-03",
-    "subject": "Tamarind Tribeca Diwali 15-course feast",
-    "url": "https://diningout.com/new-york/this-week-in-new-york-dining-november3-2026/",
-    "reason": "Diwali feast Nov 6\u20138 is a great hook but starts Thursday not today; timeliness is slightly ahead of the moment. Dropped in favour of election night which IS today. Could re-surface Wednesday.",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-03",
-    "subject": "Edmondo Big Mamma City of London opening",
-    "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/new-london-restaurants-opening-in-november-2026",
-    "reason": "Opens Nov 6, not today. Too early to post; no content live yet. Flag for Thursday.",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-03",
-    "subject": "Gone Bananas Bread Rockefeller Center debut",
-    "url": "https://diningout.com/new-york/this-week-in-new-york-dining-november3-2026/",
-    "reason": "LA banana bread brand's NYC brick-and-mortar debut is mildly interesting but not stop-scroll enough \u2014 no visual craveable dish angle, no Instagram post retrieved. Cut.",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-03",
-    "subject": "Noury SoHo new Sunday omakase",
-    "url": "https://diningout.com/new-york/this-week-in-new-york-dining-november3-2026/",
-    "reason": "Starts Nov 8, not today. Interesting but too early and no visual content retrieved.",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-03",
-    "subject": "Lunette London account handle verification",
-    "url": "https://www.hot-dinners.com/Gastroblog/Test-drive/lunette-restaurant-review-florence-knight-st-clement-hotel",
-    "reason": "Could not verify exact Instagram handle for Lunette from fetched sources \u2014 omitted account_url rather than guess. Kept article lead as it is a verified single-subject Hot Dinners test-drive.",
-    "source_type": "researched"
-  },
-  {
     "date": "2026-11-05",
     "subject": "World's 50 Best 2026",
     "url": "https://www.hot-dinners.com/2026110515505/Gastroblog/Latest-news/the-50-best-restaurants-world-2026-full-list-announced",
@@ -460,6 +395,71 @@
     "subject": "God Save The Pizza Soho \u00a31 pizzas Dec 7\u201310",
     "url": "https://www.gold-flamingo.com/2026/11/27/restaurants-bars-opening-london-december-2026/",
     "reason": "Opens Dec 7 \u2014 not today (Dec 2) and the \u00a31 pizza deal doesn't start until then. Would be a stronger pick on Dec 7. Alley Cats opening and free pizza offer is more immediately timely.",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-04",
+    "subject": "Lucky Day Greenpoint caf\u00e9",
+    "url": "https://www.instagram.com/reel/DgS-WcrJx2X/",
+    "reason": "Family-friendly neighbourhood caf\u00e9 with puppet shows and children's menus \u2014 not ResX going-out demographic",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-04",
+    "subject": "Homer Lobster London Soho",
+    "url": "https://www.chattingfood.com/post/hot-new-restaurant-openings-and-news-december-2026",
+    "reason": "Only source is a multi-venue roundup article \u2014 per rules, roundup URLs are automatically dropped as leads; no single-subject article or post permalink retrieved",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-04",
+    "subject": "National Cookie Day NYC chain deals",
+    "url": "https://www.today.com/food/desserts/national-cookie-day-deals-2026-rcna612257",
+    "reason": "All deals are national chains (Crumbl, Panera, Subway, Dunkin') \u2014 not ResX-brand restaurants; Harry Potter Shop is a novelty retail shop not a restaurant; no cool indie bakery/restaurant post found; generic tie-in with no craveable restaurant-specific content",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-04",
+    "subject": "Ludico Tribeca opening",
+    "url": "https://secretnyc.co/new-restaurants-bars-nyc-december-2026/",
+    "reason": "Only source is a multi-venue roundup; no single-subject article or post permalink retrieved; 11,750 sqft European concept feels corporate, not culturally specific enough for ResX",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-04",
+    "subject": "Tiernan & Sons Irish shebeen Islington",
+    "url": "https://www.hot-dinners.com/2026111915540/Gastroblog/Latest-news/tiernan-sons-highbury-islington-black-axe-mangal-reopening",
+    "reason": "Single-subject article URL not retrieved/confirmed via fetch \u2014 per rules, cannot cite a URL not actually retrieved; opens Dec 5 so not day-of anyway",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-04",
+    "subject": "El Paso East Harlem reopening",
+    "url": "https://secretnyc.co/new-restaurants-bars-nyc-december-2026/",
+    "reason": "30-year-old restaurant reopening in new location; no social heat or viral moment; only sourced via roundup",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-04",
+    "subject": "Don Angie 7 Fishes Dec 7-9",
+    "url": null,
+    "reason": "Moment already in dedup: 'don angie 7 fishes feast dec 7-9 collab with emilio's ballato, rezdora & lucali, booking live now'",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-04",
+    "subject": "Lungi festive cookie pop-up Hackney",
+    "url": null,
+    "reason": "Moment already in dedup: 'lungi festive cookie pop-up hackney dec 1\u201313 overlapping national cookie day dec 4'",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-04",
+    "pinned_input": "",
+    "subject": "Lucky Parlor Brooklyn",
+    "url": "https://www.instagram.com/p/DgQ4iA3Fa1V/",
+    "reason": "diversity_cap",
+    "detail": "already have an item from account 'unknown' in this digest",
     "source_type": "researched"
   }
 ]
