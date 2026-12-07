@@ -1,68 +1,5 @@
 [
   {
-    "key": "https://www.androidauthority.com/resy-partial-outage-nov-2026-3732111/",
-    "date": "2026-11-06",
-    "headline": "Resy partial outage hits all services Nov 5",
-    "detail": "Booking, search, and payments all down; company investigating, no timeline given.",
-    "so_what": ""
-  },
-  {
-    "key": "https://www.investing.com/news/sec-filings/tripadvisor-completes-700-million-sale-of-thefork-to-american-express-93CH-4991182",
-    "date": "2026-11-06",
-    "headline": "TheFork \u00d7 Amex: $700M acquisition officially closed",
-    "detail": "TripAdvisor confirmed close Nov 1; Amex nets 50,000-restaurant European footprint.",
-    "so_what": ""
-  },
-  {
-    "key": "https://techcrunch.com/2026/10/30/zests-new-ai-agent-finds-restaurants-and-books-reservations-over-text/",
-    "date": "2026-11-06",
-    "headline": "Zest SMS agent books via OpenTable, Resy, SevenRooms",
-    "detail": "Credit-card-linked text concierge books reservations without an app; Ohanian-backed.",
-    "so_what": ""
-  },
-  {
-    "key": "https://www.prnewswire.com/news-releases/hostie-adds-takeout-ordering-capabilities-to-its-ai-powered-virtual-concierge-302928735.html",
-    "date": "2026-11-06",
-    "headline": "Hostie adds AI takeout ordering to concierge",
-    "detail": "Voice and text takeout ordering goes live Nov 4; syncs with live menu and peak-hour demand.",
-    "so_what": ""
-  },
-  {
-    "key": "https://www.nrn.com/restaurant-technology/uber-eats-sees-little-traffic-from-ai-agents",
-    "date": "2026-11-06",
-    "headline": "Uber, DoorDash: AI agents near-zero real dining orders",
-    "detail": "Uber: 500 Eats orders, 4 rides from agents vs 320M trips Halloween week.",
-    "so_what": ""
-  },
-  {
-    "key": "https://www.cityam.com/what-to-eat-in-london-this-november-the-chef-collaborations-worth-booking/",
-    "date": "2026-11-06",
-    "headline": "AngloThai \u00d7 David Thompson: 2-Night Birthday Collab, Nov 10\u201311",
-    "detail": "Thai cuisine's first Michelin star chef cooks at Marylebone's AngloThai \u2014 45 seats per night, \u00a3165 five courses. Already sold out.",
-    "so_what": "David Thompson opened Nahm in London in 2001 \u2014 the world's first Michelin-starred Thai restaurant \u2014 and John Chantarasak worked under him at Nahm Bangkok before opening AngloThai. This is a mentor-returns-to-student reunion format, two nights only, 45 seats per night, already marked [sold out] by City AM. The cultural weight (Thompson rarely cooks in the UK) plus the intimate cap makes this the highest-prestige collab dinner in London this month. Sold-out status within days of announcement is the signal \u2014 this is what genuine reservation demand looks like for a named four-hands event."
-  },
-  {
-    "key": "https://resy.com/cities/new-york-ny/venues/crown-shy",
-    "date": "2026-11-06",
-    "headline": "Crown Shy Diwali: Tandoor Menu, Nov 6\u20137 Only",
-    "detail": "Chef Jassimran Singh's Indian curries and tandoor-baked naan replace regular menu for two nights.",
-    "so_what": "Crown Shy is running a full Diwali format \u2014 not a supplement, an entire menu replacement \u2014 across both Friday and Saturday prime service. This is a Michelin-starred room betting its busiest nights on a cultural calendar pivot. Multiple Indian restaurants (Tera Mera, Bungalow, Madam Ji Ki Shaadi, Tamarind) are running concurrent Diwali menus, signalling that Diwali is now a dining-out moment on par with Valentine's Day or NYE in NYC. ResX should track whether Diwali-specific reservations are spiking across the platform."
-  },
-  {
-    "key": "https://www.eventbrite.co.uk/e/smokestak-manteca-present-xv-blok-party-tickets-2002505923122",
-    "date": "2026-11-06",
-    "headline": "SMOKESTAK \u00d7 Manteca: XV Blok Party, Nov 7",
-    "detail": "10 years Smokestak + 5 years Manteca = one-night street party at Protein Studios, Shoreditch; \u00a315 tickets, charity proceeds.",
-    "so_what": "David Carter's two restaurants \u2014 Smokestak and Manteca \u2014 are the east London culinary institutions that the @realhousewivesofclapton and @nolitadirtbag-equivalent London crowd treats as anchors. A joint birthday party at a Shoreditch mid-point, priced at \u00a315 with a cocktail included, is designed to sell out fast and generate high social coverage. Food: OG brisket buns, wood-oven mortadella hotdogs, pig skin rag\u00f9. DJs. This is the London dining social event of the week \u2014 the format (two operators, shared space, charity angle, ticketed) is worth noting as a collab model."
-  },
-  {
-    "key": "https://diningout.com/new-york/this-week-in-new-york-dining-november3-2026",
-    "date": "2026-11-06",
-    "headline": "Atoboy \u00d7 Katz's: Pastrami Naengchae, Through Nov",
-    "detail": "Korean cold noodle dish with Katz's pastrami, rye croutons, mustard dressing \u2014 on menu now.",
-    "so_what": "This is Atoboy's 10th-anniversary collab series finale \u2014 the most socially legible pairing of the run (Katz's brand recognition is ceiling-level). A named dish with a named collab partner and a hard end date (Nov 30) is the exact format that drives reservation urgency. Watch how Resy surfaces limited-time collab dishes in discovery vs. standard menu items \u2014 this is a live test case."
-  },
-  {
     "key": "https://www.restaurantbusinessonline.com/technology/ai-agents-can-help-diners-book-table-it-can-also-get-them-banned",
     "date": "2026-11-09",
     "headline": "OpenTable integrates with Meta Muse agent",
@@ -789,5 +726,68 @@
     "headline": "LangSmith Engine Goals: agents self-improve via Slack",
     "detail": "Set natural-language goal; Engine mines traces, recommends fixes",
     "so_what": "Set 'reduce booking agent errors' as a goal \u2014 Engine files fix recommendations automatically"
+  },
+  {
+    "key": "https://www.restaurantbusinessonline.com/technology/ftcs-toast-lawsuit-puts-restaurant-tech-practices-under-microscope",
+    "date": "2026-12-07",
+    "headline": "FTC Toast lawsuit flags industry-wide tech fee practices",
+    "detail": "Restaurant Business Dec 4: experts say hidden fees and cancellation traps are common across restaurant tech.",
+    "so_what": "The Oct 29 FTC suit against Toast is now being framed by restaurant tech veterans as an industry-wide problem, not a Toast-specific one. The specific allegations \u2014 hidden fees, subscription traps, difficult cancellations \u2014 are practices regulators are now actively litigating. Any reservation platform charging per-cover fees, auto-renewing contracts, or early-termination penalties is operating in the same regulatory territory. ResX should audit its own contract terms for any language that could attract the same scrutiny \u2014 especially if it has early-termination fees or opaque per-reservation charges."
+  },
+  {
+    "key": "https://www.seroundtable.com/google-business-profiles-appt-book-dinner-reserve-42605.html",
+    "date": "2026-12-07",
+    "headline": "Google lets operators toggle reservation links off",
+    "detail": "Self-serve control over which booking buttons appear on Google Business Profile listings, live Nov 23.",
+    "so_what": "Every restaurant's Google listing now surfaces only the booking partners the operator actively leaves on. That's a consent-and-visibility lever that sits upstream of any reservation platform. If a restaurant turns off OpenTable or Resy from their GBP listing, that traffic stops. ResX needs to know whether its integration with Google Business Profile gives partner restaurants a toggle or whether it defaults to on \u2014 and what happens to discoverability on Google Maps for restaurants that use ResX without a named GBP partner integration."
+  },
+  {
+    "key": "https://blockclubchicago.org/2026/12/04/chef-grant-achatz-to-close-next-his-fulton-market-restaurant-after-2027/",
+    "date": "2026-12-07",
+    "headline": "Achatz closes Next after 2027; ticket reservations open now",
+    "detail": "Alinea Group announces Next's closure; 2027 is final season; prepaid 'season ticket' reservations opened Monday.",
+    "so_what": "Next is a pure prepaid-ticketed reservation model \u2014 no walk-ins, no same-day availability, no traditional cover management. The closure announcement triggered an immediate reservation demand spike (season tickets opened the same week). The Alinea Group operates multiple high-profile concepts including Alinea itself, which continues. This is a concrete data point: the prepaid ticketed format is structurally dependent on its reservation infrastructure in a way traditional restaurants are not \u2014 and a final-year closure creates urgency among diners to book, all of which flows through whichever platform holds the ticketing. For ResX, the broader signal is that Chicago's highest-profile fine dining operator is in a transition moment, and the Alinea Group's reservation infrastructure decisions for its remaining concepts are worth tracking."
+  },
+  {
+    "key": "https://lacopinekitchen.substack.com/p/nyc-pop-up-at-chez-nous-127-128-join",
+    "date": "2026-12-07",
+    "headline": "La Copine Pops Up at Marlton, Two Nights Only",
+    "detail": "Joshua Tree cult restaurant at Chez Nous Dec 7\u20138; $115/head, piano late seatings.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.hospitalityandcateringnews.com/2026/11/homer-lobster-to-open-first-permanent-london-restaurant-in-soho-on-1-december/",
+    "date": "2026-12-07",
+    "headline": "Homer Lobster Opens First UK Site, Soho",
+    "detail": "Paris lobster-roll chain now permanent at 5 D'Arblay St; caviar upgrade available.",
+    "so_what": ""
+  },
+  {
+    "key": "https://theintelligent.co.uk/food/2026/auditions-brings-post-nostalgia-dining-regents-canal",
+    "date": "2026-12-07",
+    "headline": "Auditions Opens in Former Holborn Studios",
+    "detail": "Canal-side Hoxton all-dayer: chilli prawn cocktail, nihari toastie, 3am licence Thu\u2013Sat.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.codeflamme.com/insights/react-native-0-89-rc-native-module-audit-before-december-7-stable",
+    "date": "2026-12-07",
+    "headline": "React Native 0.89 stable lands today, Dec 7",
+    "detail": "Cleanup release: old bridge APIs removed, assets-registry package gone, CLI plugin no longer auto-detected",
+    "so_what": "Run the RC branch against your app now \u2014 react-native-svg and lottie-react-native both fail to build on 0.89 until dependencies are updated."
+  },
+  {
+    "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+    "date": "2026-12-07",
+    "headline": "AWS Greenlight enforces agent rules outside the model",
+    "detail": "Dec 1 preview: plain-language rules become deterministic blocks on agent tool calls",
+    "so_what": "Gate your Node booking agent's refund or availability writes in Greenlight before shipping to prod \u2014 catches policy breaks the model's own reasoning won't."
+  },
+  {
+    "key": "https://tbreak.com/aws-reinvent-2026-amplify-kiro-crews-project-c2/",
+    "date": "2026-12-07",
+    "headline": "AWS Amplify Gen 3 ships: code to live URL in 60 seconds",
+    "detail": "re:Invent Dec 1: free tier, flat-rate plans, 15+ frameworks, native support for Kiro/Claude Code/Codex",
+    "so_what": "Spike a Firebase-backed ResX internal tool on Amplify Gen 3 this sprint \u2014 free tier and instant rollback cut deploy friction for one-engineer experiments."
   }
 ]

@@ -439,20 +439,6 @@
     "id": "le perroquet::LDN"
   },
   {
-    "name": "Imad's Syrian Kitchen Shoreditch",
-    "date": "opens November 30",
-    "blurb": "Michelin Bib Gourmand Syrian chef Imad Alarnab opens a 71-cover East London outpost with Shoreditch-exclusive dishes.",
-    "city": "LDN",
-    "website": "https://imadssyriankitchen.co.uk",
-    "instagram_handle": "@imadssyriankitchen",
-    "instagram_url": "https://www.instagram.com/imadssyriankitchen/",
-    "source_url": "https://thenudge.com/london-restaurants-opening-soon/",
-    "category": "watching",
-    "importance_rank": 0,
-    "merged_from": [],
-    "id": "imads syrian kitchen shoreditch::LDN"
-  },
-  {
     "name": "Ramirez al Carb\u00f3n",
     "date": "opens December 3",
     "blurb": "Charcoal grill spinoff from the NYT-listed Taqueria Ramirez team, in Carroll Gardens.",
@@ -510,5 +496,49 @@
     "id": "anois::LDN",
     "importance_rank": 2,
     "merged_from": []
+  },
+  {
+    "name": "The Hero's Return",
+    "date": "opens December 16",
+    "blurb": "Bancone team's British riverside pub at Battersea Power Station, ex-St John chef Jonathan Woolway.",
+    "city": "LDN",
+    "website": "https://www.theherosreturn.pub",
+    "instagram_handle": "@theherosreturn_battersea",
+    "instagram_url": "https://www.instagram.com/theherosreturn_battersea/",
+    "source_url": "https://www.londonxlondon.com/heros-return-battersea-power-station-pub/",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": [],
+    "id": "heros return::LDN"
+  },
+  {
+    "name": "Berenjak",
+    "date": "opens early 2027",
+    "blurb": "London's Michelin Bib Gourmand Persian kabab house from JKS Restaurants, opening at 324 Lafayette St in NoHo; NYC-exclusive dishes confirmed.",
+    "city": "NYC",
+    "website": "",
+    "instagram_handle": "",
+    "instagram_url": "",
+    "source_url": "https://ny.eater.com/news/415280/berenjak-persian-restaurant-jks-kian-samyani",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": [
+      "berenjak::NYC",
+      "https://ny.eater.com/news/415280/berenjak-persian-restaurant-jks-kian-samyani"
+    ]
+  },
+  {
+    "name": "Yagi Izakaya",
+    "date": "opens January 13",
+    "blurb": "Beloved Kernel Brewery pop-up gets its first permanent Shoreditch home, finessed izakaya dishes.",
+    "city": "LDN",
+    "website": "",
+    "instagram_handle": "@yagi_izakaya",
+    "instagram_url": "https://www.instagram.com/yagi_izakaya/",
+    "source_url": "https://thenudge.com/london-restaurants-opening-soon/",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": [],
+    "id": "yagi izakaya::LDN"
   }
 ]
