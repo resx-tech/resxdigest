@@ -789,5 +789,96 @@
     "headline": "AWS Amplify Gen 3 ships: code to live URL in 60 seconds",
     "detail": "re:Invent Dec 1: free tier, flat-rate plans, 15+ frameworks, native support for Kiro/Claude Code/Codex",
     "so_what": "Spike a Firebase-backed ResX internal tool on Amplify Gen 3 this sprint \u2014 free tier and instant rollback cut deploy friction for one-engineer experiments."
+  },
+  {
+    "key": "https://resy.com",
+    "date": "2026-12-08",
+    "headline": "Resy activates automatic Tock profile linking",
+    "detail": "Same-email users now auto-linked; preferences sync across both platforms live.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.restaurantbusinessonline.com/technology/restaurant-loyalty-app-blackbird-launches-payment-network",
+    "date": "2026-12-08",
+    "headline": "Blackbird launches full payments network, Blackbird Pay",
+    "detail": "Flat 2% processing fee; NFC puck check-in opens tab and guest profile instantly.",
+    "so_what": ""
+  },
+  {
+    "key": "https://rsvpify.com/dinner-party-trends-2026/",
+    "date": "2026-12-08",
+    "headline": "Timeleft featured in WSJ dinner-with-strangers trend piece",
+    "detail": "Dec 3 WSJ column covers Timeleft alongside rivals; app claims 4M+ members, 200+ cities.",
+    "so_what": ""
+  },
+  {
+    "key": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses",
+    "date": "2026-12-08",
+    "headline": "DoorDash breach exposes 273M records via AI attack",
+    "detail": "AI-powered hack stole names, addresses, phones; restaurant accounts potentially affected",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.nrn.com/restaurant-labor/the-restaurant-industry-lost-more-than-21-000-jobs-in-november",
+    "date": "2026-12-08",
+    "headline": "Foodservice sheds 21,600 jobs, worst November since recession",
+    "detail": "First November hiring decline since Great Recession; job openings at May 2020 lows",
+    "so_what": ""
+  },
+  {
+    "key": "https://markedbymorgan.substack.com/p/this-week-in-nyc-marked-21b",
+    "date": "2026-12-08",
+    "headline": "Dreambean \u00d7 Tony's Chocolonely: Frozen Banana Split Hot Choc",
+    "detail": "Williamsburg caf\u00e9's December collab drink runs through Dec 31.",
+    "so_what": ""
+  },
+  {
+    "key": "https://resy.com/cities/new-york-ny/venues/le-chene",
+    "date": "2026-12-08",
+    "headline": "Le Ch\u00eane Four-Hands with Chef Valentin Raffali, Dec 7",
+    "detail": "West Village French spot runs named chef collab dinner on Resy.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.londonmuseum.org.uk/whats-on/london-tastes/",
+    "date": "2026-12-08",
+    "headline": "London Museum 'London Tastes' Live: Vittles' Nunn Curates",
+    "detail": "Smithfield museum's food season, Vittles founder as guest editor.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.gold-flamingo.com/2026/12/05/whats-on-in-london-7-13-december-2026-2/",
+    "date": "2026-12-08",
+    "headline": "El Pastor Turns 10: Free Trompo Tacos, Borough Market Dec 10",
+    "detail": "Street party, live trompo carve, no booking; walk-up only 6:30pm.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.shakeshack.co.uk/2026/11/24/shake-shack-paddington-opening/",
+    "date": "2026-12-08",
+    "headline": "Shake Shack Paddington Opens Dec 11, Croissant Shake Exclusive",
+    "detail": "22nd UK Shack; first 100 get free Paddington-only Croissant Shake.",
+    "so_what": ""
+  },
+  {
+    "key": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "date": "2026-12-08",
+    "headline": "OpenAI Dots agents drop to $20 Plus",
+    "detail": "Persistent always-on agents with computer use now on Plus tier",
+    "so_what": "Assign one Dot to monitor your sprint calendar and Slack \u2014 zero extra cost if team is already on Plus"
+  },
+  {
+    "key": "https://qz.com/nvidia-openai-microsoft-consortium-ai-agents-120726",
+    "date": "2026-12-08",
+    "headline": "Nvidia/OpenAI/Microsoft back agent context standard",
+    "detail": "MCP, AGENTS.md, Agent Skills named as portable cross-agent foundations",
+    "so_what": "Build ResX Node agents on MCP now \u2014 today's integrations become portable across all consortium tools without rework"
+  },
+  {
+    "key": "https://huggingface.co/blog/qwen4",
+    "date": "2026-12-08",
+    "headline": "Qwen4-35B open-weight ships, Apache 2.0",
+    "detail": "1M-context multimodal MoE, 3.8B active params, Ollama day-zero support",
+    "so_what": "Run via Ollama for TypeScript agent tasks \u2014 cuts API spend to zero, no guest data leaves your infra"
   }
 ]

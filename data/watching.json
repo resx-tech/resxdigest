@@ -540,5 +540,19 @@
     "importance_rank": 0,
     "merged_from": [],
     "id": "yagi izakaya::LDN"
+  },
+  {
+    "name": "Lok Kee",
+    "date": "opens early 2027",
+    "blurb": "Chef Lucas Sin's Hong Kong cha chaan teng, taking over Chinatown's M Star Cafe.",
+    "city": "NYC",
+    "website": "",
+    "instagram_handle": "",
+    "instagram_url": "",
+    "source_url": "https://newyorkeatshere.com/p/m-star-cafe-closing-lok-kee-lucas-sin",
+    "category": "watching",
+    "id": "lok kee::NYC",
+    "importance_rank": 1,
+    "merged_from": []
   }
 ]
