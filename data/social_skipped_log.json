@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-11-05",
-    "subject": "World's 50 Best 2026",
-    "url": "https://www.hot-dinners.com/2026110515505/Gastroblog/Latest-news/the-50-best-restaurants-world-2026-full-list-announced",
-    "reason": "no_usable_link",
-    "detail": "no valid post permalink and no single-subject editorial lead (roundup/guide URLs rejected)",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-05",
-    "subject": "Caf\u00e9 Gitane NYC",
-    "url": "https://diningout.com/new-york/nyc-bar-restaurant-openings-nov3-2026/",
-    "reason": "no_usable_link",
-    "detail": "no valid post permalink and no single-subject editorial lead (roundup/guide URLs rejected)",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-05",
-    "subject": "Elezar Mayfair",
-    "url": "https://www.hot-dinners.com/2024040213114/Gastroblog/Latest-news/new-london-restaurants-bars-opening-this-week",
-    "reason": "no_usable_link",
-    "detail": "no valid post permalink and no single-subject editorial lead (roundup/guide URLs rejected)",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-05",
-    "subject": "Lady Delilah NYC",
-    "url": "https://diningout.com/new-york/nyc-bar-restaurant-openings-nov3-2026/",
-    "reason": "h.wood Group supper club opening (Nov 3) is very fresh but leans Vegas-celebrity-bottle-service rather than ResX's cool-downtown-insider vibe; ranked below Caf\u00e9 Gitane for brand fit",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-05",
-    "subject": "Some Guy's House viral apartment steak",
-    "url": "https://www.dexerto.com/entertainment/viral-steak-restaurant-serves-customers-straight-out-of-their-apartment-window-3423854/",
-    "reason": "Exact moment already on the already-featured dedup list ('viral apartment-window steak pulley system going massive overnight, nov 2\u20133 2026') \u2014 dropped",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-05",
-    "subject": "Diwali / Tamarind Tribeca feast",
-    "url": "https://diningout.com/new-york/this-week-in-new-york-dining-november3-2026/",
-    "reason": "Diwali is today (great timeliness) but Tamarind Tribeca's 15-course feast starts tomorrow Nov 6, not today; angle is too generic without a visually craveable post to anchor it, and no IG permalink found",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-05",
-    "subject": "Atoboy x Katz's pastrami naengchae",
-    "url": "https://diningout.com/new-york/this-week-in-new-york-dining-november3-2026/",
-    "reason": "Genuinely interesting collab but no visual post permalink found, and running all November so no urgency today specifically; ranked below the stronger items",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-05",
-    "subject": "Lunette rooftop Florence Knight",
-    "url": "https://www.hot-dinners.com/2024040213114/Gastroblog/Latest-news/new-london-restaurants-bars-opening-this-week",
-    "reason": "Very strong opening (Thames rooftop views, Florence Knight's return) but no IG post permalink extracted; would compete with Elezar for the LDN repost slot and Elezar has stronger stop-scroll concept; dropped to avoid two LDN lead-only reposts",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-05",
-    "subject": "Edmondo Big Mamma City opening",
-    "url": "https://www.hot-dinners.com/2024040213114/Gastroblog/Latest-news/new-london-restaurants-bars-opening-this-week",
-    "reason": "Opens tomorrow Nov 6 \u2014 good momentum but Big Mamma is a known maximalist chain without the insider-cool edge ResX needs; Smokestak x Manteca is a stronger LDN story for tomorrow",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-05",
-    "subject": "Bar Douro Soho third site",
-    "url": "https://www.hot-dinners.com/2024040213114/Gastroblog/Latest-news/new-london-restaurants-bars-opening-this-week",
-    "reason": "Solid opening (Nov 4, Portuguese beef focus) but doesn't have a specific viral moment or scroll-stopping angle; no IG permalink found",
-    "source_type": "researched"
-  },
-  {
     "date": "2026-11-10",
     "subject": "Strakers NYC (Thomas Straker first US restaurant)",
     "url": "https://www.instagram.com/strakers_nyc/",
@@ -460,6 +387,69 @@
     "url": "https://www.instagram.com/p/DgQ4iA3Fa1V/",
     "reason": "diversity_cap",
     "detail": "already have an item from account 'unknown' in this digest",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-08",
+    "subject": "Lucky Day Greenpoint Caf\u00e9",
+    "url": "https://www.instagram.com/reel/DgS-WcrJx2X/",
+    "reason": "On-brand reel exists but concept (family caf\u00e9, children's programming, pantry staples) is too wholesome/off-demographic for ResX's 25-35 going-out audience",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-08",
+    "subject": "Ludico Tribeca opening",
+    "url": "https://secretnyc.co/new-restaurants-bars-nyc-december-2026/",
+    "reason": "11,750 sq ft European restaurant in Tribeca is interesting but no standalone IG post found, no specific today hook, and the roundup-only source is not eligible as a lead",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-08",
+    "subject": "Kuroneko East Village ramen",
+    "url": "https://www.theinfatuation.com/new-york/guides/new-nyc-restaurants-openings",
+    "reason": "Compelling (23-year-old chef, ex-Rai Rai Ken space, globally influenced ramen) but no post permalink or standalone article found in this run; would need a separate drill-down to surface a real post",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-08",
+    "subject": "Fiaschetteria Pistoia Bethnal Green",
+    "url": "https://www.londonxlondon.com/new-restaurant-and-bar-openings-london/",
+    "reason": "Great east London Italian-trattoria story but opened late November \u2014 older than the 14-day freshness window for a repost, and no post permalink extracted",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-08",
+    "subject": "Reemie's Cakes Notting Hill",
+    "url": "https://www.londonxlondon.com/new-restaurant-and-bar-openings-london/",
+    "reason": "Opens December 14 \u2014 not today, no urgency hook for Dec 8",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-08",
+    "subject": "Land Bar Artisan Tribeca",
+    "url": "https://www.instagram.com/p/DgI_UaWBymv/",
+    "reason": "Opens December 15 \u2014 not yet open, too early to post; real permalink exists but the moment isn't today",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-08",
+    "subject": "Tiernan & Sons Highbury Corner Irish shebeen",
+    "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/new-london-restaurants-opening-in-december-2026",
+    "reason": "Opened Dec 5 \u2014 interesting BAM comeback story but no standalone post permalink found and already a few days in; prioritised King of Soho (opens today) for the LDN opening slot",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-08",
+    "subject": "Santo Cielo Italian sandwiches Holborn",
+    "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/new-london-restaurants-opening-in-december-2026",
+    "reason": "Opened Dec 5 and the Italian-sandwich trend has had heavy coverage all year; not distinctive enough to cut through today",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-08",
+    "subject": "tableturn.nyc December dining trends",
+    "url": "https://tableturn.nyc/blogs/whats-trending-in-nyc-dining-december-2026",
+    "reason": "SEO-bait / AI-generated listicle content (fictional restaurants like 'Lumi\u00e8re' with Chef Antoine Dupont \u2014 no real source verification); automatically disqualified",
     "source_type": "researched"
   }
 ]
