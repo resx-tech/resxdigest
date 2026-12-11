@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-11-10",
-    "subject": "Strakers NYC (Thomas Straker first US restaurant)",
-    "url": "https://www.instagram.com/strakers_nyc/",
-    "reason": "already-featured moment \u2014 'strakers nyc soho opening, first us outpost of london restaurant, october 10 2026' is in the dedup list",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-10",
-    "subject": "Krasshaus Williamsburg soft serve opening",
-    "url": "https://www.yahoo.com/lifestyle/articles/restaurant-openings-know-york-city-201112506.html",
-    "reason": "posted Oct 30 = 11 days ago, borderline fresh, but soft serve wave already well-trodden on ResX feed; weaker stop-scroll vs. other items",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-10",
-    "subject": "Dusty Knuckle Finsbury Park opening",
-    "url": "https://www.hot-dinners.com/2024040213114/Gastroblog/Latest-news/new-london-restaurants-bars-opening-this-week",
-    "reason": "neighbourhood bakery, strong locally but low FOMO/desire-fit for ResX's 25-35 going-out audience; no visual post permalink found",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-10",
-    "subject": "Mili LES opening (Estela chef)",
-    "url": "https://www.yahoo.com/lifestyle/articles/restaurant-openings-know-york-city-201112506.html",
-    "reason": "credible opening but no visual post found and no stop-scroll hook surfaced yet; will likely land on hit lists in a week or two",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-10",
-    "subject": "Norte NYC Flatiron Mexican steakhouse",
-    "url": "https://wheresthebuzz.substack.com/p/wheres-the-buzz-new-york-city-november",
-    "reason": "interesting but no specific viral dish or scroll-stopping reel found; account @nortenyc not yet well-established in search results",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-10",
-    "subject": "Edmondo Big Mamma City of London opening",
-    "url": "https://www.hot-dinners.com/2024040213114/Gastroblog/Latest-news/new-london-restaurants-bars-opening-this-week",
-    "reason": "Big Mamma openings are reliable content but opened last week (Nov 3-7 window) with no specific viral reel or dish post found to cite; deferred",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-10",
-    "subject": "Tattu floating restaurant Canary Wharf opening",
-    "url": "https://www.hot-dinners.com/2024040213114/Gastroblog/Latest-news/new-london-restaurants-bars-opening-this-week",
-    "reason": "opens Nov 13 not today; Canary Wharf location less aligned with ResX's east London / downtown core audience",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-10",
-    "subject": "Mixue viral Chinese beverage chain lands in NYC",
-    "url": "https://www.modash.io/find-influencers/united-states/new-york-city/food",
-    "reason": "source is an influencer marketing directory not editorial; no single-subject article or real post permalink found",
-    "source_type": "researched"
-  },
-  {
     "date": "2026-11-12",
     "subject": "St. JOHN x 40ft Brewery",
     "url": "https://40ftbrewery.com/pages/events",
@@ -450,6 +394,85 @@
     "subject": "tableturn.nyc December dining trends",
     "url": "https://tableturn.nyc/blogs/whats-trending-in-nyc-dining-december-2026",
     "reason": "SEO-bait / AI-generated listicle content (fictional restaurants like 'Lumi\u00e8re' with Chef Antoine Dupont \u2014 no real source verification); automatically disqualified",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-11",
+    "subject": "Shake Shack Paddington Croissant Shake",
+    "url": "https://www.laviezine.com/1692733/new-london-restaurant-openings-december-2026-london-x-london/",
+    "reason": "no_usable_link",
+    "detail": "no valid post permalink and no single-subject editorial lead (roundup/guide URLs rejected)",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-11",
+    "subject": "Fiaschetteria Pistoia Bethnal Green",
+    "url": "https://www.laviezine.com/1692733/new-london-restaurant-openings-december-2026-london-x-london/",
+    "reason": "no_usable_link",
+    "detail": "no valid post permalink and no single-subject editorial lead (roundup/guide URLs rejected)",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-11",
+    "subject": "Lady Delilah / Brasserie Boulud / Room Service Bar roundup",
+    "url": "https://wheresthebuzz.substack.com/p/wheres-the-buzz-new-york-city-december",
+    "reason": "Article itself used as article_url lead for Lady Delilah; Brasserie Boulud and Room Service Bar not strong enough individually to warrant their own slot \u2014 Boulud is established brand not a fresh moment, Room Service has no standout visual hook",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-11",
+    "subject": "Lundy's Red Hook 1926 centennial prices",
+    "url": "https://jeremyjacobowitz.substack.com/p/viral-cinnamon-rolls-arrive-in-nyc",
+    "reason": "Fun shareable hook ($0.25 oysters Sundays, $0.25 martinis) but no confirmed IG post or visual to anchor it, and Friday isn't the day with the best deal (Sunday oysters, Monday martinis); not strong enough without a real post permalink",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-11",
+    "subject": "Homer Lobster Soho London opening",
+    "url": "https://www.chattingfood.com/post/hot-new-restaurant-openings-and-news-december-2026",
+    "reason": "Opened Dec 1 (10 days ago), just within window, but no confirmed IG permalink found and already 10 days into press cycle \u2014 not fresh enough without a real post to surface",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-11",
+    "subject": "The Poet Smithfield pub opening",
+    "url": "https://www.laviezine.com/1692733/new-london-restaurant-openings-december-2026-london-x-london/",
+    "reason": "Strong insider pick (Sune team, vertical chicken, scampi fry Scotch egg) but no IG permalink found and no unique reason it's specifically today vs any day this week; dropped in favour of Fiaschetteria which has a stronger scroll-stop visual concept",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-11",
+    "subject": "Hive Cinnamon Rolls NYC opening",
+    "url": "https://jeremyjacobowitz.substack.com/p/viral-cinnamon-rolls-arrive-in-nyc",
+    "reason": "Opens Dec 18 \u2014 not yet open, no content to repost today; flag for next week",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-11",
+    "subject": "UOVO white truffle tagliatelle NYC",
+    "url": "https://jeremyjacobowitz.substack.com/p/viral-cinnamon-rolls-arrive-in-nyc",
+    "reason": "White truffle season at UOVO is a real visual/craveable moment but no confirmed IG post permalink and would require a separate account from COTE NYC (both NYC items this run); weaker visual anchor without the real post",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-11",
+    "subject": "The King of Soho late-night bar Soho",
+    "url": "https://www.laviezine.com/1692733/new-london-restaurant-openings-december-2026-london-x-london/",
+    "reason": "Already-featured moment in dedup list (the-king-of-soho-opens-on-old-compton-street \u2014 3am-licence-dirty-martinis-oysters-day-one) \u2014 cannot reuse",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-11",
+    "subject": "Bancone Oxford Street 7th London opening",
+    "url": "https://uk.style.yahoo.com/11-best-london-restaurants-opening-000403763.html",
+    "reason": "Opened Dec 8 (3 days ago), already in several roundups; Bancone is an established group without a scroll-stopping new dish or visual hook to surface; not fresh enough to earn a slot",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-11",
+    "subject": "Sparrow Italia Chelsea NYC opening",
+    "url": "https://wheresthebuzz.substack.com/p/wheres-the-buzz-new-york-city-december",
+    "reason": "Visually strong (120 ceramic sparrows, nightly live music) but IG account could not be confirmed from fetched pages and already in same roundup article as Lady Delilah \u2014 same source, same day, dedup rule; Lady Delilah is the stronger lead",
     "source_type": "researched"
   }
 ]
