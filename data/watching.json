@@ -554,5 +554,48 @@
     "id": "lok kee::NYC",
     "importance_rank": 1,
     "merged_from": []
+  },
+  {
+    "name": "Shawarma Center",
+    "date": "November 2026",
+    "blurb": "Uzbek-style shawarma counter on the LES, open until 5am Saturdays.",
+    "city": "NYC",
+    "website": "",
+    "instagram_handle": "",
+    "instagram_url": "",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": [
+      "shawarma center::NYC"
+    ]
+  },
+  {
+    "name": "Alley Cats Pizza Battersea",
+    "date": "December 5",
+    "blurb": "NY-style 14-inch pies cross the river; bar open until 1am Thurs\u2013Sat with pepperoni martinis.",
+    "city": "LDN",
+    "website": "https://www.alleycatspizza.co.uk",
+    "instagram_handle": "@alleycatspizzalondon",
+    "instagram_url": "https://www.instagram.com/alleycatspizzalondon/",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": [
+      "alley cats pizza battersea::LDN"
+    ]
+  },
+  {
+    "name": "Kuchisabi at The Marquee Moon",
+    "date": "opens January 8",
+    "blurb": "Japanese-American chef Lana Matsuyama; 20-cover bistro with French onion soup and Suntory whisky.",
+    "city": "LDN",
+    "website": "",
+    "instagram_handle": "",
+    "instagram_url": "",
+    "source_url": "https://thenudge.com/london-restaurants-opening-soon/",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": [
+      "kuchisabi at marquee moon::LDN"
+    ]
   }
 ]

@@ -1,82 +1,5 @@
 [
   {
-    "key": "https://www.restaurantbusinessonline.com/technology/ai-agents-can-help-diners-book-table-it-can-also-get-them-banned",
-    "date": "2026-11-09",
-    "headline": "OpenTable integrates with Meta Muse agent",
-    "detail": "Muse books OpenTable reservations; Resy evaluates but hasn't committed",
-    "so_what": "OpenTable now has a confirmed native connector inside Meta Muse \u2014 the consumer AI agent targeting billions of users \u2014 letting Muse book tables end-to-end. Resy said only that it will 'continue to evaluate opportunities.' This is the second major AI-agent surface (after TikTok Must Eat) where OpenTable has moved faster than Resy this month. The pattern matters: if agents become a primary booking path for under-35 diners, Resy's wait-and-see posture creates a structural gap. ResX should be watching which platforms are building agent-first booking paths and how that changes where guests start their reservation journey."
-  },
-  {
-    "key": "https://www.restaurantonline.co.uk/Article/2026/11/04/claude-bosi-to-return-to-michelin-house-as-he-announces-closure-of-his-the-peninsula-london-restaurant/",
-    "date": "2026-11-09",
-    "headline": "Brooklands by Claude Bosi closes January; Michelin House project confirmed spring 2027",
-    "detail": "Two-star Peninsula London restaurant closes Jan 2027; Bosi opens new Michelin House concept spring 2027",
-    "so_what": "Brooklands by Claude Bosi \u2014 a two-Michelin-starred room that secured its stars in four months \u2014 closes in January 2027. Bosi simultaneously confirmed a new opening at Michelin House (81 Fulham Road, Chelsea) for spring 2027: a completely new concept, not a Bibendum revival. The Peninsula London will launch its own new restaurant concept in the space. This creates two high-demand reservation openings in London in the same quarter: a new Bosi concept at a prestige Chelsea address, and a hotel flagship from one of London's most visible five-star properties. Both will need to build guest databases, set reservation infrastructure, and manage launch-week demand spikes from scratch. Spring 2027 is the window to be in front of both."
-  },
-  {
-    "key": "https://www.nrn.com/restaurant-finance/mergers-acquisitions",
-    "date": "2026-11-09",
-    "headline": "Dine Brands formally rejects $39/share takeover bid",
-    "detail": "Board rejected Arkhouse/Cobblers Cove proposal Oct 29; bidders pushed back Nov 2",
-    "so_what": "Dine Brands (Applebee's, IHOP, Fuzzy's \u2014 1,700+ locations) formally rejected the $39/share acquisition proposal on October 29; the bidders responded on November 2 expressing frustration and reiterating their interest. The rights plan previously flagged as a 'poison pill' is now actively in use. The fight is not over \u2014 bidders explicitly said they believe due diligence would surface additional value. This is an active, unresolved takeover situation with a 12-month window on the rights plan. A new PE owner rationalizing the tech stack across 1,700 franchised locations would make centralized decisions about reservation, waitlist, and guest data vendors. That is a platform-level opportunity for ResX, not a venue-by-venue one."
-  },
-  {
-    "key": "https://www.restaurantdive.com/news/mcdonalds-expands-drive-thru-voice-archy-tests/873788/",
-    "date": "2026-11-09",
-    "headline": "McDonald's confirms nationwide AI drive-thru by 2027",
-    "detail": "Archy voice AI expands U.S. and Australia; 50 weekly labor hours saved per store",
-    "so_what": "McDonald's CEO confirmed this week on an earnings call that Archy \u2014 its Google-built voice AI \u2014 is expanding across U.S. and Australian drive-thrus with a nationwide completion target of 2027. The claim: 50 labor hours saved per store per week. Franchisees are skeptical on the hospitality trade-off, and 85% of consumers still prefer human interaction. This is not a reservation story, but it is the largest real-world deployment of AI as the primary guest interaction layer in the industry. If Archy works at scale, it sets the expectation that AI-mediated ordering and guest interaction is table stakes \u2014 including at the reservation moment. The franchisee skepticism is also worth watching: it's the same tension ResX will encounter selling AI-driven guest interaction to operators who are protective of hospitality."
-  },
-  {
-    "key": "https://www.rockefellercenter.com/ko-kr/events/5-acres-x-miznon-chicago-italian-beef-pita/",
-    "date": "2026-11-09",
-    "headline": "Miznon \u00d7 Baxtrom: Chicago Beef Pita, One Week",
-    "detail": "Greg Baxtrom's Italian beef pita at all NYC Miznons Nov 11\u201317, charity proceeds.",
-    "so_what": ""
-  },
-  {
-    "key": "https://www.nycforfree.co/events/15th-birthday-dominique-ansel-bakery",
-    "date": "2026-11-09",
-    "headline": "Dominique Ansel \u00d7 Russ & Daughters: Latke Bagel, 3 Days",
-    "detail": "Bakery's 15th birthday collab: laminated brioche latke, trout roe, 5\u00a2 coffee.",
-    "so_what": ""
-  },
-  {
-    "key": "https://www.restaurantonline.co.uk/Article/2026/10/27/elizabeth-haighs-mei-mei-goods-to-launch-three-month-restaurant-residency-at-john-lewis-oxford-street/",
-    "date": "2026-11-09",
-    "headline": "Mei Mei Takes Over John Lewis Oxford Street Food Hall",
-    "detail": "Elizabeth Haigh's kopitiam runs Platter 3 months; Mei Mei sauces hit 249 Waitrose Nov 9.",
-    "so_what": ""
-  },
-  {
-    "key": "https://londontheinside.com/best-food-events-in-london/",
-    "date": "2026-11-09",
-    "headline": "NYC's La Cantine Pops Up at Ellie's Bar, Dalston",
-    "detail": "Bushwick French luncheonette takes over London's coolest bar Nov 25\u201328, Thanksgiving special.",
-    "so_what": ""
-  },
-  {
-    "key": "https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/",
-    "date": "2026-11-09",
-    "headline": "Conductor cloud shuts Nov 20; switch now",
-    "detail": "Meta acquired Conductor; cloud deletes data Nov 20.",
-    "so_what": "Move parallel agent workflows to Traycer (MIT, free) before Nov 13 read-only date."
-  },
-  {
-    "key": "https://zapier.com/blog/claude-duet/",
-    "date": "2026-11-09",
-    "headline": "Claude Duet free limit reset expires Nov 30",
-    "detail": "Anthropic's always-on agent in research preview; one-time limit reset available.",
-    "so_what": "Join waitlist this week \u2014 free on your existing Pro plan, limit reset gone after Nov 30."
-  },
-  {
-    "key": "https://www.honeycomb.io/blog/honeycomb-introduces-ai-sre-agents",
-    "date": "2026-11-09",
-    "headline": "Honeycomb ships SRE agents, early access open",
-    "detail": "Team Agents watch deploys and catch regressions from traces.",
-    "so_what": "Request early access today; point one agent at your Node/Firebase deploy to replace manual regression checks."
-  },
-  {
     "key": "https://cryptobriefing.com/opentable-chatgpt-integration-190000-diners/",
     "date": "2026-11-13",
     "headline": "OpenTable ChatGPT integration: 190K diners in September",
@@ -880,5 +803,89 @@
     "headline": "Qwen4-35B open-weight ships, Apache 2.0",
     "detail": "1M-context multimodal MoE, 3.8B active params, Ollama day-zero support",
     "so_what": "Run via Ollama for TypeScript agent tasks \u2014 cuts API spend to zero, no guest data leaves your infra"
+  },
+  {
+    "key": "https://www.restaurantbusinessonline.com/technology/opentable-will-require-restaurants-make-it-their-primary-reservations-system",
+    "date": "2026-12-11",
+    "headline": "OpenTable mandates primary-system status, operators balk",
+    "detail": "Wolfgang Puck group faces rebuild-or-leave decision on new TOS",
+    "so_what": ""
+  },
+  {
+    "key": "https://pricingsaas.com/companies/opentable.restaurantsolutions/diffs/2026W50",
+    "date": "2026-12-11",
+    "headline": "OpenTable axes $149 Basic tier, two plans remain",
+    "detail": "Basic plan removed Dec 6; pricing now Core $299/mo and Pro $499/mo only.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.americanexpress.com/en-us/newsroom/technology-innovation/amex-app-ai-discovery-tools-travel-dining-resy/",
+    "date": "2026-12-11",
+    "headline": "Resy launches AI 'Blends' dining discovery tool",
+    "detail": "Blends matches two users' taste profiles to joint restaurant picks; NYC iOS pilot live Dec 9.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.nrn.com/restaurant-labor/the-restaurant-industry-lost-more-than-21-000-jobs-in-november",
+    "date": "2026-12-11",
+    "headline": "Restaurants shed 21,600 jobs in November, worst since recession",
+    "detail": "Foodservice down 8,100 YoY; job openings lowest since May 2020",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.restaurantbusinessonline.com/technology/doordash-grubhub-stake-claims-agentic-ordering-race",
+    "date": "2026-12-11",
+    "headline": "DoorDash and Grubhub go native inside Muse, Instinct",
+    "detail": "Both delivery apps now offer direct API connections to consumer AI agents",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.restaurantbusinessonline.com/technology/feds-eye-black-box-third-party-delivery-pricing",
+    "date": "2026-12-11",
+    "headline": "FTC opens inquiry into delivery fee black box",
+    "detail": "Fee transparency scrutiny expands; no rules yet, enforcement risk live",
+    "so_what": ""
+  },
+  {
+    "key": "https://play.google.com/store/apps/details?id=com.timeleft.app",
+    "date": "2026-12-11",
+    "headline": "Timeleft ships Repeat feature for reconnecting past diners",
+    "detail": "In-app Repeat lets members invite prior connections to future dinners; live Dec 4 update.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.tacobell.com/newsroom/global-taco-exchange-butter-chicken-chalupa",
+    "date": "2026-12-11",
+    "headline": "Taco Bell India's Butter Chicken Chalupa Hits NYC",
+    "detail": "701k fan votes landed it; Cantina at 976 6th Ave hosts India live portal Dec 11.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.london-now.co.uk/news/26788836.tv-chef-big-opens-first-restaurant-north-london/",
+    "date": "2026-12-11",
+    "headline": "Big Has Opens Liman: BYO Coal-Fired Kebabs, Palmers Green",
+    "detail": "Opened Dec 3; whole seabass, Cyprus d\u00f6ner, oregano chips; under \u00a325; Jamie Oliver visited soft launch.",
+    "so_what": ""
+  },
+  {
+    "key": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "date": "2026-12-11",
+    "headline": "Copilot Fusion GA: top benchmark, one-third the cost",
+    "detail": "Routes tasks across models; beats Claude Code at 67% lower per-task cost",
+    "so_what": "Switch to Fusion High this sprint \u2014 30% off model costs through Dec 31 only"
+  },
+  {
+    "key": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+    "date": "2026-12-11",
+    "headline": "Gemini Agent and Minis land in Workspace",
+    "detail": "Multi-step agent across Gmail, Docs, Sheets; MCP connects Jira and Slack",
+    "so_what": "Create a team mini for sprint reporting \u2014 already included on Business plan seats"
+  },
+  {
+    "key": "https://cyberinsider.com/proton-lumo-code-private-ai-coding-agent/",
+    "date": "2026-12-11",
+    "headline": "Proton ships EU-hosted open-source coding agent",
+    "detail": "Terminal agent; Swiss servers; no code retained for training; reads CLAUDE.md",
+    "so_what": "Run on guest-data Node modules \u2014 zero code-retention risk, EU infra, free to test"
   }
 ]
