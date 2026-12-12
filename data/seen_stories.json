@@ -887,5 +887,47 @@
     "headline": "Proton ships EU-hosted open-source coding agent",
     "detail": "Terminal agent; Swiss servers; no code retained for training; reads CLAUDE.md",
     "so_what": "Run on guest-data Node modules \u2014 zero code-retention risk, EU infra, free to test"
+  },
+  {
+    "key": "https://www.restaurantbusinessonline.com/technology/doordash-grubhub-stake-claims-agentic-ordering-race",
+    "date": "2026-12-12",
+    "headline": "Delivery apps open API doors to AI agents",
+    "detail": "DoorDash and Grubhub formally integrated with Muse and Instinct this week, giving AI agents a direct API route into food ordering \u2014 bypassing restaurant websites entirely.",
+    "so_what": "This is the delivery-side mirror of the reservation bot crisis. DoorDash and Grubhub have made a deliberate choice: sanctioned agent access via official API, not browser scraping. That positions delivery as the AI-agent-friendly path for getting food, while reservation platforms (and direct restaurant ordering) remain bot-hostile. If the pattern holds, agentic diners default to delivery for convenience and direct booking for experience \u2014 which raises the stakes for reservation platforms to define their own sanctioned-agent access policy before delivery captures the agentic intent layer entirely. Muse already told testers it prioritizes 'best way to complete the order' over lowest price, and that navigating a restaurant's website directly is 'slower and more fragile.' That framing actively steers agent traffic away from direct reservation flows."
+  },
+  {
+    "key": "https://www.nrn.com/family-dining/denny-s-accused-of-using-ai-tool-to-fix-prices-in-antitrust-lawsuit",
+    "date": "2026-12-12",
+    "headline": "Denny's sued over AI franchise price coordination",
+    "detail": "Federal class action filed Dec 4 alleges Denny's used Revenue Management Solutions' Price Studio software to coordinate menu prices across franchisees.",
+    "so_what": "This is the third major restaurant chain (after McDonald's and Wendy's) hit with an AI price-fixing suit in 2026. The legal theory is that a shared algorithmic pricing tool, even without explicit coordination, constitutes anticompetitive conduct when it draws on competitors' confidential data. The direct ResX implication: any platform that aggregates pricing, demand, or availability data across multiple independent restaurant operators and uses it to generate recommendations \u2014 including yield-managed pricing for prepaid covers or dynamic reservation fees \u2014 is operating in territory that plaintiffs' lawyers are now actively litigating. ResX should map which of its data flows, if any, could be characterised as feeding a shared analytical layer across competing restaurant clients."
+  },
+  {
+    "key": "https://www.restaurantbusinessonline.com/technology/feds-eye-black-box-third-party-delivery-pricing",
+    "date": "2026-12-12",
+    "headline": "FTC opens scrutiny of third-party delivery pricing opacity",
+    "detail": "Restaurant Business reports Dec 11 that federal regulators are stepping up review of digital delivery fee transparency; no proposed rule yet, still information-gathering stage.",
+    "so_what": "The FTC's framing \u2014 that existing fee structures in delivery are a consumer protection problem \u2014 is the same framing being applied to restaurant tech contract terms in the Toast lawsuit. The agency is now examining the full stack: hidden delivery fees, opaque per-order charges, and subscription traps. Reservation platforms charge per-cover fees and in some cases auto-renewing contracts. If the FTC's food-delivery rulemaking advances to a proposed rule, it will likely establish a disclosure standard that the broader restaurant tech sector \u2014 not just delivery \u2014 will be measured against. The consent-and-transparency standard is moving in one direction only."
+  },
+  {
+    "key": "https://ppc.land/custom-gpts-face-a-december-11-shutdown-as-openai-moves-them-to-plugins/",
+    "date": "2026-12-12",
+    "headline": "OpenAI custom GPTs gone today, Dec 11",
+    "detail": "All custom GPTs stopped running; replacement is ChatGPT plugins with MCP support",
+    "so_what": "Migrate any internal ResX GPT to a ChatGPT plugin with MCP before workflows silently break"
+  },
+  {
+    "key": "https://i10x.ai/news/ai-coding-agents-over-engineering-minimal-change-prompt-study",
+    "date": "2026-12-12",
+    "headline": "3-sentence prompt shrinks agent patches 40%",
+    "detail": "Amazon arXiv paper: minimal-change system prompt cuts tokens 42%, boosts resolution rate",
+    "so_what": "Paste the TRIM prompt into every Claude Code session \u2014 cuts review overhead on Node/TypeScript PRs today, free"
+  },
+  {
+    "key": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "date": "2026-12-12",
+    "headline": "Gemini 4 free in 7 agents via Ultra plan",
+    "detail": "Google 30-day pilot: Ultra subscribers run Gemini 4 in Amp, OpenCode, Hermes Agent, no API key",
+    "so_what": "If anyone on the team has Google AI Ultra, test Gemini 4 Carbon on long TypeScript tasks this sprint \u2014 zero added cost through Jan 9"
   }
 ]

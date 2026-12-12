@@ -570,20 +570,6 @@
     ]
   },
   {
-    "name": "Alley Cats Pizza Battersea",
-    "date": "December 5",
-    "blurb": "NY-style 14-inch pies cross the river; bar open until 1am Thurs\u2013Sat with pepperoni martinis.",
-    "city": "LDN",
-    "website": "https://www.alleycatspizza.co.uk",
-    "instagram_handle": "@alleycatspizzalondon",
-    "instagram_url": "https://www.instagram.com/alleycatspizzalondon/",
-    "category": "watching",
-    "importance_rank": 0,
-    "merged_from": [
-      "alley cats pizza battersea::LDN"
-    ]
-  },
-  {
     "name": "Kuchisabi at The Marquee Moon",
     "date": "opens January 8",
     "blurb": "Japanese-American chef Lana Matsuyama; 20-cover bistro with French onion soup and Suntory whisky.",
@@ -597,5 +583,81 @@
     "merged_from": [
       "kuchisabi at marquee moon::LDN"
     ]
+  },
+  {
+    "name": "Boucherie Upper West Side",
+    "date": "December 2026",
+    "blurb": "French brasserie with 255 seats serving steak frites and escargots on Columbus Ave.",
+    "city": "NYC",
+    "website": "",
+    "instagram_handle": "",
+    "instagram_url": "",
+    "cover_image_post": "",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": [],
+    "id": "boucherie upper west side::NYC"
+  },
+  {
+    "name": "Roman's Vodka Bar",
+    "date": "December 2026",
+    "blurb": "Eastern European cocktail bar in West Village with 17 international vodkas and pyshki.",
+    "city": "NYC",
+    "website": "",
+    "instagram_handle": "",
+    "instagram_url": "",
+    "cover_image_post": "",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": [],
+    "id": "romans vodka bar::NYC"
+  },
+  {
+    "name": "Silent H",
+    "date": "opens December 15",
+    "blurb": "Toronto's acclaimed modern Mexican restaurant opens its first U.S. location in Meatpacking.",
+    "city": "NYC",
+    "website": "https://silenthnyc.com",
+    "instagram_handle": "@silenth.nyc",
+    "instagram_url": "https://www.instagram.com/silenth.nyc/",
+    "cover_image_post": "",
+    "source_url": "https://secretnyc.co/new-restaurants-bars-nyc-december-2026/",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": [],
+    "id": "silent h::NYC"
+  },
+  {
+    "name": "Nikuya Tanaka",
+    "date": "opens December 15",
+    "blurb": "Nine-seat Tribeca wagyu omakase from Ginza's 80-year-old beef institution; $400/10-course, 45-month Matsusaka beef, 428 Greenwich.",
+    "city": "NYC",
+    "website": "",
+    "instagram_handle": "",
+    "instagram_url": "",
+    "cover_image_post": "",
+    "source_url": "https://secretnyc.co/new-restaurants-bars-nyc-december-2026/",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": [
+      "nikuya tanaka::NYC",
+      "https://stupiddope.com/2026/12/nikuya-tanaka-brings-ginzas-rarest-wagyu-to-a-nine-seat-tribeca-counter/"
+    ],
+    "id": "nikuya tanaka::NYC"
+  },
+  {
+    "name": "H. Valley De Nuit",
+    "date": "opens December 18",
+    "blurb": "Weekend-only Parisian wine bar pop-up inside West Village bakery H. Valley.",
+    "city": "NYC",
+    "website": "",
+    "instagram_handle": "",
+    "instagram_url": "",
+    "cover_image_post": "",
+    "source_url": "https://secretnyc.co/new-restaurants-bars-nyc-december-2026/",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": [],
+    "id": "h valley de nuit::NYC"
   }
 ]
