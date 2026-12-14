@@ -498,20 +498,6 @@
     "merged_from": []
   },
   {
-    "name": "The Hero's Return",
-    "date": "opens December 16",
-    "blurb": "Bancone team's British riverside pub at Battersea Power Station, ex-St John chef Jonathan Woolway.",
-    "city": "LDN",
-    "website": "https://www.theherosreturn.pub",
-    "instagram_handle": "@theherosreturn_battersea",
-    "instagram_url": "https://www.instagram.com/theherosreturn_battersea/",
-    "source_url": "https://www.londonxlondon.com/heros-return-battersea-power-station-pub/",
-    "category": "watching",
-    "importance_rank": 0,
-    "merged_from": [],
-    "id": "heros return::LDN"
-  },
-  {
     "name": "Berenjak",
     "date": "opens early 2027",
     "blurb": "London's Michelin Bib Gourmand Persian kabab house from JKS Restaurants, opening at 324 Lafayette St in NoHo; NYC-exclusive dishes confirmed.",
@@ -659,5 +645,19 @@
     "importance_rank": 0,
     "merged_from": [],
     "id": "h valley de nuit::NYC"
+  },
+  {
+    "name": "Kong",
+    "date": "opens late 2026 / early 2027",
+    "blurb": "Chinese public house by Andrew Wong (two-Michelin-starred A.Wong) and Dishoom co-founder Amar Radia; dumplings, noodles, pints at 9\u201311 Folgate St, Shoreditch.",
+    "city": "LDN",
+    "website": "https://www.kongiskong.com",
+    "instagram_handle": "@kong.is.kong",
+    "instagram_url": "https://www.instagram.com/kong.is.kong/",
+    "source_url": "https://www.hot-dinners.com/2026060315112/Gastroblog/Latest-news/kong-andrew-wong-chinese-pub-restaurant-shoreditch-london",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": [],
+    "id": "kong::LDN"
   }
 ]
