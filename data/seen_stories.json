@@ -915,5 +915,75 @@
     "headline": "Google Gemini agent and Minis land in Workspace",
     "detail": "Persistent agent in Gmail, Docs, Sheets; team minis get own email, 300+ MCP connectors",
     "so_what": "Create one no-code team mini this sprint to handle a recurring Sheets or Gmail coordination task"
+  },
+  {
+    "key": "https://www.americanexpress.com/en-us/newsroom/technology-innovation/amex-app-ai-discovery-tools-travel-dining-resy/",
+    "date": "2026-12-15",
+    "headline": "Amex launches 5 AI tools across Resy and Amex App, including natural-language Dining Companion and collaborative Resy Blends NYC pilot",
+    "detail": "Dec 9: Amex rolls out Dining Companion (conversational natural-language Resy recs in Amex App), Resy Blends (two-user joint dining profile matching, NYC pilot only in Resy iOS), Resy Recommendations for Upcoming Trips, Wishlist Builder, and Trip Explorer \u2014 all built on the proprietary Amex Intelligence Platform using cardholder spending data.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.timeout.com/newyork/news/the-worlds-best-new-restaurant-is-right-here-in-nyc-according-to-beli-121126",
+    "date": "2026-12-15",
+    "headline": "Beli Plated 2026: Or'esh (SoHo) named world's best new restaurant \u2014 and just earned its first Michelin star",
+    "detail": "Beli's annual user-ranked list (80 million ratings) dropped Dec 11 with Or'esh at #1 globally; the open-fire Israeli restaurant on West Broadway opened Feb 2026 from Catch Hospitality Group with chef Nadav Greenberg. As of Dec 15, Or'esh also received its first Michelin star \u2014 booked through March.",
+    "so_what": ""
+  },
+  {
+    "key": "https://robbreport.com/food-drink/dining/atomix-london-pop-up-1238864571/",
+    "date": "2026-12-15",
+    "headline": "Atomix at Annabel's: Final 4 Nights",
+    "detail": "World's No. 11 restaurant (two Michelin stars, only U.S. restaurant in 50 Best top 50) closes its first-ever London residency Dec 19 \u2014 12-seat Upstairs counter at Annabel's Mayfair, Annabel's members only, 10-course menu \u00a3295, Dom P\u00e9rignon pairings. Preview of 2027 permanent London restaurant Kiji.",
+    "so_what": ""
+  },
+  {
+    "key": "https://resy.com/cities/new-york-ny/venues/dame-new-york?date=2026-12-09&seats=2",
+    "date": "2026-12-15",
+    "headline": "Dame: Feast of the Several Fishes, Christmas Eve",
+    "detail": "Dame (85 MacDougal St) renames its Christmas Eve service 'Feast of the Several Fishes' \u2014 $150 tasting menu, Dec 24 only, 5\u20138:30pm; selections include shrimp cocktails, grilled oysters, stuffed squid, and sticky toffee tiramisu. Book on Resy.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.therakishgent.co.uk/pages/where-to-eat-drink-london-christmas-festive-guide",
+    "date": "2026-12-15",
+    "headline": "Tr\u00e8sind Mayfair's First London Christmas Day",
+    "detail": "Mayfair outpost of Dubai's three-Michelin-star Tr\u00e8sind Studio marks its first London Christmas: \u00a3145 set menu, Dec 25, 12\u20134pm. Garam masala and Tellicherry pepper turkey carved tableside with Malabar butter gravy; Orkney scallop with Kristal caviar; flaming Christmas pudding with Indian spices and Glenmorangie, inspired by Kerala plum cake.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.yahoo.com/lifestyle/food-drink/articles/where-eat-christmas-york-city-233944299.html",
+    "date": "2026-12-15",
+    "headline": "Trudie's \u00d7 Nom Wah: Jewish-Chinese Christmas Eve",
+    "detail": "Carroll Gardens tavern Trudie's (524 Court St) teams up with Nom Wah \u2014 NYC's oldest dim sum parlor \u2014 for a one-night a la carte Christmas Eve dinner Dec 24: dumplings, rotisserie duck-laced egg noodles, and scallion pancakes.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.calonglondon.com/",
+    "date": "2026-12-15",
+    "headline": "Calong Opens Off-Days for Korean Christmas Feast",
+    "detail": "Stoke Newington Michelin Bib Gourmand Calong opens on its usual days off \u2014 Mon 21 and Tue 22 Dec \u2014 for a \u00a360 four-course sharing feast: kimchi croquettes, Joo's fried chicken with sweet chilli and cranberry, Cornish lemon sole with seafood jjamppong or BBQ Iberico pork presa, all with crispy potatoes, sprouts and bulgogi jus; returning Baked Alaska for dessert.",
+    "so_what": ""
+  },
+  {
+    "key": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "date": "2026-12-15",
+    "headline": "Meta blocks rival agents from WhatsApp Dec 14",
+    "detail": "Instinct removed globally except EU/Brazil/Turkey; CMA investigation opened.",
+    "so_what": "Any booking agent ResX builds for WhatsApp is now a Meta-permission problem \u2014 design for RCS or native app from the start."
+  },
+  {
+    "key": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+    "date": "2026-12-15",
+    "headline": "Claude Duet GA: auto-activates Team plan Dec 17",
+    "detail": "Out of preview Dec 10; reads email/calendar; enables Claude Code sessions hands-free.",
+    "so_what": "Go to Org Settings > Products > Claude Duet today \u2014 opt in or out before it switches on automatically Wednesday."
+  },
+  {
+    "key": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "date": "2026-12-15",
+    "headline": "GPT-6.3 Astra: 4x cheaper per coding task",
+    "detail": "Same $8/$40 token price as 6.2; costs $6.13/task vs $26.54 for Claude.",
+    "so_what": "Swap Node agent calls to gpt-6.3-astra this sprint \u2014 same price, ~75% lower API bill per task."
   }
 ]

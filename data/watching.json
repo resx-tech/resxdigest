@@ -137,20 +137,6 @@
     ]
   },
   {
-    "name": "Chippy's",
-    "date": "opens September 2026",
-    "blurb": "Counter-service fish and chips shop from the Dame team, East Village.",
-    "city": "NYC",
-    "website": "",
-    "instagram_handle": "@chippysfish",
-    "instagram_url": "https://www.instagram.com/chippysfish/",
-    "source_url": "https://www.theinfatuation.com/new-york/guides/nyc-fall-restaurant-openings-2026",
-    "category": "watching",
-    "id": "chippys::NYC",
-    "importance_rank": 3,
-    "merged_from": []
-  },
-  {
     "name": "Five Feet",
     "date": "opens September 2026",
     "blurb": "Pan pizza from Legare and WatchHouse founders; 1cm heritage-grain dough milled on site, Bermondsey.",
@@ -299,20 +285,6 @@
     "id": "koakuma::NYC"
   },
   {
-    "name": "Pardeh",
-    "date": "opens November 18",
-    "blurb": "Iranian-inspired 42-cover restaurant from ex-Drunken Butler chef Yma Apa, east London.",
-    "city": "LDN",
-    "website": "",
-    "instagram_handle": "@pardehlondon",
-    "instagram_url": "https://www.instagram.com/pardehlondon/",
-    "source_url": "https://www.timeout.com/london/news/best-new-restaurants-october-2026-100126",
-    "category": "watching",
-    "importance_rank": 0,
-    "merged_from": [],
-    "id": "pardeh::LDN"
-  },
-  {
     "name": "Romy",
     "date": "opens Fall 2026",
     "blurb": "Fine-dining Soho spot with caviar service, black truffle lasagna, and wagyu porterhouse.",
@@ -437,23 +409,6 @@
     "importance_rank": 0,
     "merged_from": [],
     "id": "le perroquet::LDN"
-  },
-  {
-    "name": "Ramirez al Carb\u00f3n",
-    "date": "opens December 3",
-    "blurb": "Charcoal grill spinoff from the NYT-listed Taqueria Ramirez team, in Carroll Gardens.",
-    "city": "NYC",
-    "website": "",
-    "instagram_handle": "",
-    "instagram_url": "",
-    "source_url": "",
-    "category": "watching",
-    "importance_rank": 0,
-    "merged_from": [
-      "ramirez al carb\u00f3n::NYC",
-      "https://markedbymorgan.substack.com/p/this-week-in-nyc-marked-770"
-    ],
-    "id": "ramirez al carb\u00f3n::NYC"
   },
   {
     "name": "Han & Han",
@@ -585,20 +540,6 @@
     "id": "boucherie upper west side::NYC"
   },
   {
-    "name": "Roman's Vodka Bar",
-    "date": "December 2026",
-    "blurb": "Eastern European cocktail bar in West Village with 17 international vodkas and pyshki.",
-    "city": "NYC",
-    "website": "",
-    "instagram_handle": "",
-    "instagram_url": "",
-    "cover_image_post": "",
-    "category": "watching",
-    "importance_rank": 0,
-    "merged_from": [],
-    "id": "romans vodka bar::NYC"
-  },
-  {
     "name": "Silent H",
     "date": "opens December 15",
     "blurb": "Toronto's acclaimed modern Mexican restaurant opens its first U.S. location in Meatpacking.",
@@ -659,5 +600,21 @@
     "importance_rank": 0,
     "merged_from": [],
     "id": "kong::LDN"
+  },
+  {
+    "name": "The Thomas",
+    "date": "opens January 2027",
+    "blurb": "280-seat Art Deco restaurant and supper club at 62 Thomas St, Tribeca pairing dinner with live music and theatrical performance; chef Jae Kyung Ahn (ex-Chef's Table at Brooklyn Fare, TAO Downtown); invitation sign-ups open, Resy page live.",
+    "city": "NYC",
+    "website": "",
+    "instagram_handle": "",
+    "instagram_url": "",
+    "cover_image_post": "",
+    "source_url": "https://www.oftmw.com/restaurants/the-thomas-new-york/",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": [
+      "thomas::NYC"
+    ]
   }
 ]
