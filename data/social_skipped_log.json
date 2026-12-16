@@ -1,21 +1,5 @@
 [
   {
-    "date": "2026-11-12",
-    "subject": "St. JOHN x 40ft Brewery",
-    "url": "https://40ftbrewery.com/pages/events",
-    "reason": "no_usable_link",
-    "detail": "no valid post permalink and no single-subject editorial lead (roundup/guide URLs rejected)",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-12",
-    "subject": "PAM by Karla Knowles",
-    "url": "https://www.instagram.com/pam.restaurant/",
-    "reason": "no_usable_link",
-    "detail": "no valid post permalink and no single-subject editorial lead (roundup/guide URLs rejected)",
-    "source_type": "researched"
-  },
-  {
     "date": "2026-11-19",
     "subject": "Mariah Carey Holiday Bar Mayfair",
     "url": "https://thenudge.com/london-restaurants-opening-soon/",
@@ -473,6 +457,77 @@
     "subject": "Sparrow Italia Chelsea NYC opening",
     "url": "https://wheresthebuzz.substack.com/p/wheres-the-buzz-new-york-city-december",
     "reason": "Visually strong (120 ceramic sparrows, nightly live music) but IG account could not be confirmed from fetched pages and already in same roundup article as Lady Delilah \u2014 same source, same day, dedup rule; Lady Delilah is the stronger lead",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-16",
+    "subject": "Tiernan & Sons F\u00f3id\u00edn Meara",
+    "url": "https://www.instagram.com/tiernan_and_sons/",
+    "reason": "stale_content",
+    "detail": "posted_days_ago=999 \u2014 older than the 14-day freshness window (or undated)",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-16",
+    "subject": "Lucky Parlor chuka izakaya Brooklyn",
+    "url": "https://www.instagram.com/p/DgQ4iA3Fa1V/",
+    "reason": "already-featured moment \u2014 'tokyo-inspired chuka izakaya opens in bed-stuy, brooklyn \u2014 first week' is on the dedup list",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-16",
+    "subject": "Lucky Day Greenpoint family caf\u00e9",
+    "url": "https://www.instagram.com/reel/DgS-WcrJx2X/",
+    "reason": "family-friendly community caf\u00e9 \u2014 not on-brand for ResX's 25-35 going-out audience",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-16",
+    "subject": "Roman's Vodka Bar West Village",
+    "url": "https://www.instagram.com/reel/DgV2LRUxQqv/",
+    "reason": "interesting concept but Eastern European vodka bar hasn't broken culturally yet \u2014 not a scroll-stopper vs other options today",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-16",
+    "subject": "The Hero's Return pub Battersea Power Station",
+    "url": "https://www.hot-dinners.com/2026072015236/Gastroblog/Latest-news/hero-s-return-pub-battersea-power-station",
+    "reason": "opens today and interesting (ex-St John chef) but no Instagram permalink retrievable and niche hospitality-insider audience vs. aspirational ResX feed",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-16",
+    "subject": "Reemie's Cakes Notting Hill second bakery",
+    "url": "https://www.hot-dinners.com/2026092515393/Gastroblog/Latest-news/reemies-cakes-bakery-ledbury-road-notting-hill",
+    "reason": "cute and local but not in ResX's core going-out/dining lane \u2014 bakery caf\u00e9 with no strong FOMO angle today",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-16",
+    "subject": "Han & Han Belgravia modern Chinese (Jeff Tan ex-Hakkasan)",
+    "url": "https://www.hot-dinners.com/2026101215443/Gastroblog/Latest-news/han-han-chinese-restaurant-jeff-tan-opening-belgravia",
+    "reason": "opening date still TBC \u2014 cannot confirm it's open or that a fresh post exists",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-16",
+    "subject": "The Hive viral cinnamon rolls NYC Dec 18 opening",
+    "url": "https://jeremyjacobowitz.substack.com/p/viral-cinnamon-rolls-arrive-in-nyc",
+    "reason": "opens Dec 18 \u2014 not open yet today, no post to surface; worth watching Thursday",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-16",
+    "subject": "Tiernan & Sons Kerrygold sandwich post",
+    "url": "https://www.instagram.com/p/DegnTdLDAT2/",
+    "reason": "this is an older Kerrygold pop-up post from the same space \u2014 not the right moment to represent the new permanent Tiernan & Sons opening",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-16",
+    "subject": "Where's the Buzz NYC December 2026 roundup",
+    "url": "https://wheresthebuzz.substack.com/p/wheres-the-buzz-new-york-city-december",
+    "reason": "already-sent URL \u2014 hard dedup",
     "source_type": "researched"
   }
 ]
