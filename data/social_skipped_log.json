@@ -529,5 +529,92 @@
     "url": "https://wheresthebuzz.substack.com/p/wheres-the-buzz-new-york-city-december",
     "reason": "already-sent URL \u2014 hard dedup",
     "source_type": "researched"
+  },
+  {
+    "date": "2026-12-17",
+    "subject": "Chez Wan Dalston",
+    "url": "https://www.designmynight.com/london/blog/new-restaurants-london",
+    "reason": "no_usable_link",
+    "detail": "no valid post permalink and no single-subject editorial lead (roundup/guide URLs rejected)",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-17",
+    "subject": "Wright Brothers Covent Garden",
+    "url": "https://www.designmynight.com/london/blog/new-restaurants-london",
+    "reason": "no_usable_link",
+    "detail": "no valid post permalink and no single-subject editorial lead (roundup/guide URLs rejected)",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-17",
+    "subject": "The Hero's Return Battersea",
+    "url": "https://saltmag.co.uk/london-restaurant-openings-december-2026-and-january-2027/",
+    "reason": "no_usable_link",
+    "detail": "no valid post permalink and no single-subject editorial lead (roundup/guide URLs rejected)",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-17",
+    "subject": "B. Penhale Farringdon",
+    "url": "https://www.designmynight.com/london/blog/new-restaurants-london",
+    "reason": "November 2026 opening \u2014 approximately 17-20 days old, beyond the ~14-day freshness window; stale for a repost",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-17",
+    "subject": "Tiernan & Sons Highbury",
+    "url": "https://www.designmynight.com/london/blog/new-restaurants-london",
+    "reason": "Soft launched Dec 3 \u2014 14 days ago, right on the edge of stale; Chez Wan from the same article is fresher and more on-brand for the downtown ResX audience",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-17",
+    "subject": "Bancone Oxford Street",
+    "url": "https://www.designmynight.com/london/blog/new-restaurants-london",
+    "reason": "Opened Dec 8, now 9 days old and already well-covered; pasta at an Oxford Street Debenhams lacks the downtown cool-girl energy ResX wants",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-17",
+    "subject": "Caravan Southbank",
+    "url": "https://saltmag.co.uk/london-restaurant-openings-december-2026-and-january-2027/",
+    "reason": "Opened Dec 3 \u2014 14 days ago and Caravan is not a new or surprising name; not stop-scroll enough for ResX's feed",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-17",
+    "subject": "Ludico Tribeca opening",
+    "url": "https://secretnyc.co/new-restaurants-bars-nyc-december-2026/",
+    "reason": "No single-subject article found with specific post permalink or verified Instagram handle; concept not distinctive enough to pursue without real post",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-17",
+    "subject": "Nikuya Tanaka NYC wagyu omakase Dec 15",
+    "url": "https://secretnyc.co/new-restaurants-bars-nyc-december-2026/",
+    "reason": "Only a roundup mention found, no single-subject article or post permalink retrievable within fetch budget; would have been strong content",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-17",
+    "subject": "tastebuds_nyc TikTok viral eating every cuisine in NYC",
+    "url": "https://www.dexerto.com/tiktok/tiktokers-go-viral-eating-every-food-in-the-world-but-just-in-one-city-3312898/",
+    "reason": "Article dated ~318 days ago \u2014 well outside freshness window; moment is not from December 2026",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-17",
+    "subject": "HaSalon Thursday $79 three-course menu",
+    "url": "https://jeremyjacobowitz.substack.com/p/viral-cinnamon-rolls-arrive-in-nyc",
+    "reason": "Interesting Thursday hook but HaSalon is a recurring offer, not a new moment; not distinctive enough to beat The Hive or Mark Chalet from the same article",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-17",
+    "subject": "UOVO white truffle tagliatelle season",
+    "url": "https://jeremyjacobowitz.substack.com/p/viral-cinnamon-rolls-arrive-in-nyc",
+    "reason": "White truffle season is well-established; not specific enough to one new moment to drive FOMO today; lacks the timeliness spike of opening-day content",
+    "source_type": "researched"
   }
 ]
