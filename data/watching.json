@@ -425,20 +425,6 @@
     "id": "han & han::LDN"
   },
   {
-    "name": "Chez Wan",
-    "date": "opens January 2027",
-    "blurb": "Tempo team's 20-seat Chinese-Vietnamese wine bar with cult natural wines, Dalston.",
-    "city": "LDN",
-    "website": "https://www.chezwan.co.uk",
-    "instagram_handle": "",
-    "instagram_url": "",
-    "source_url": "https://thenudge.com/chez-wan/",
-    "category": "watching",
-    "id": "chez wan::LDN",
-    "importance_rank": 1,
-    "merged_from": []
-  },
-  {
     "name": "Anois",
     "date": "opens mid-January 2027",
     "blurb": "Paddy Maher's Irish-Asian debut in Brixton Village, backed by Robin Gill.",
@@ -540,39 +526,6 @@
     "id": "boucherie upper west side::NYC"
   },
   {
-    "name": "Silent H",
-    "date": "opens December 15",
-    "blurb": "Toronto's acclaimed modern Mexican restaurant opens its first U.S. location in Meatpacking.",
-    "city": "NYC",
-    "website": "https://silenthnyc.com",
-    "instagram_handle": "@silenth.nyc",
-    "instagram_url": "https://www.instagram.com/silenth.nyc/",
-    "cover_image_post": "",
-    "source_url": "https://secretnyc.co/new-restaurants-bars-nyc-december-2026/",
-    "category": "watching",
-    "importance_rank": 0,
-    "merged_from": [],
-    "id": "silent h::NYC"
-  },
-  {
-    "name": "Nikuya Tanaka",
-    "date": "opens December 15",
-    "blurb": "Nine-seat Tribeca wagyu omakase from Ginza's 80-year-old beef institution; $400/10-course, 45-month Matsusaka beef, 428 Greenwich.",
-    "city": "NYC",
-    "website": "",
-    "instagram_handle": "",
-    "instagram_url": "",
-    "cover_image_post": "",
-    "source_url": "https://secretnyc.co/new-restaurants-bars-nyc-december-2026/",
-    "category": "watching",
-    "importance_rank": 0,
-    "merged_from": [
-      "nikuya tanaka::NYC",
-      "https://stupiddope.com/2026/12/nikuya-tanaka-brings-ginzas-rarest-wagyu-to-a-nine-seat-tribeca-counter/"
-    ],
-    "id": "nikuya tanaka::NYC"
-  },
-  {
     "name": "H. Valley De Nuit",
     "date": "opens December 18",
     "blurb": "Weekend-only Parisian wine bar pop-up inside West Village bakery H. Valley.",
@@ -616,5 +569,46 @@
     "merged_from": [
       "thomas::NYC"
     ]
+  },
+  {
+    "name": "YO\u016aK",
+    "date": "opens December 21",
+    "blurb": "Contemporary Thai restaurant in Greenwich Village exploring four historical eras of Thai cuisine.",
+    "city": "NYC",
+    "website": "https://www.youknyc.com",
+    "instagram_handle": "@youknyc",
+    "instagram_url": "https://www.instagram.com/youknyc/",
+    "source_url": "",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": [],
+    "id": "yo\u016bk::NYC"
+  },
+  {
+    "name": "Chez Wan",
+    "date": "soft launch December 17\u201319; official opening January 2027",
+    "blurb": "20-seat Vietnamese-Chinese wine bar from the Tempo team, next door to Dan's in Dalston.",
+    "city": "LDN",
+    "website": "https://www.chezwan.co.uk/",
+    "instagram_handle": "",
+    "instagram_url": "",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": [],
+    "id": "chez wan::LDN"
+  },
+  {
+    "name": "Okka",
+    "date": "opens January 13",
+    "blurb": "Greek-Cypriot and Turkish cooking from two ex-Manteca chefs at The Compton Arms.",
+    "city": "LDN",
+    "website": "",
+    "instagram_handle": "@okka.ldn",
+    "instagram_url": "https://www.instagram.com/okka.ldn/",
+    "source_url": "https://londontheinside.com/the-compton-arms-has-picked-its-next-kitchen-residency-its-from-two-former-manteca-chefs/",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": [],
+    "id": "okka::LDN"
   }
 ]

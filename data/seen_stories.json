@@ -1,96 +1,5 @@
 [
   {
-    "key": "https://www.nrn.com/restaurant-technology/chatgpt-launches-google-like-profiles-for-businesses",
-    "date": "2026-11-16",
-    "headline": "ChatGPT now hosts claimable restaurant business profiles",
-    "detail": "Restaurants claim profiles in Business Hub; ChatGPT search now 1/5 Google's volume.",
-    "so_what": "ChatGPT is now a live discovery surface \u2014 not just a booking conduit \u2014 with a Google-style profile layer restaurants can own. If ChatGPT becomes where guests start their dining search (search volume at 20% of Google's and climbing), reservation links embedded in those profiles become prime real estate. This is the same pattern as Google Business Profiles in 2015: whoever gets restaurants to link booking integrations into ChatGPT profiles early controls the conversion path."
-  },
-  {
-    "key": "https://www.restaurantbusinessonline.com/technology/ai-agents-can-help-diners-book-table-it-can-also-get-them-banned",
-    "date": "2026-11-16",
-    "headline": "AI agents booking tables \u2014 and getting banned",
-    "detail": "Platforms cracking down; some diners lose accounts for bot-assisted grabs.",
-    "so_what": "OpenTable named in the crackdown; Resy/SevenRooms cited as affected platforms. The piece frames unauthorized AI agents \u2014 not sanctioned partners like Zest or Birdie \u2014 as a growing enforcement problem. ResX needs a clear position: which agent-booking behaviors are permitted on-platform, and how does enforcement policy affect legitimate integrations the team is building or evaluating?"
-  },
-  {
-    "key": "https://finance.biggo.com/news/1fe848c9-d582-4ccf-802b-5b8533c34ca6",
-    "date": "2026-11-16",
-    "headline": "Google AI Mode adds live restaurant reservation search",
-    "detail": "Nov 6: AI Mode searches real-time availability across booking sites; Japan launch with Gurunavi, Ikyu, ebica.",
-    "so_what": ""
-  },
-  {
-    "key": "https://www.opentable.com/blog/newsroom/",
-    "date": "2026-11-16",
-    "headline": "OpenTable launches private and group dining marketplace",
-    "detail": "New hub books private rooms and large-group reservations end-to-end on OpenTable.",
-    "so_what": "OpenTable is moving into event and group dining \u2014 a segment historically managed via phone, email, and third-party tools like Tripleseat. If OpenTable captures private dining discovery and booking in-platform, it extends its data moat into high-value, high-spend occasions that are currently underserved by reservation platforms. This is directly relevant to how ResX positions its own group/event features \u2014 or partners \u2014 before OpenTable locks that category."
-  },
-  {
-    "key": "https://blog.resy.com/newsroom/resy-restaurants-claude-anthropic/",
-    "date": "2026-11-16",
-    "headline": "Resy restaurants now discoverable in Claude",
-    "detail": "Claude users explore U.S. Resy restaurants in-chat; availability shown before redirecting to Resy to book.",
-    "so_what": ""
-  },
-  {
-    "key": "https://www.restaurantbusinessonline.com/technology/blackbird-makes-its-case-cryptocurrency-restaurants",
-    "date": "2026-11-16",
-    "headline": "Blackbird opens FlyNet to third-party app builders",
-    "detail": "FlyNet blockchain network now accepts developer and restaurant custom apps; processing fees drop to ~1.5%.",
-    "so_what": ""
-  },
-  {
-    "key": "https://apps.apple.com/us/app/dorsia-members-club/id1589267208",
-    "date": "2026-11-16",
-    "headline": "Dorsia ships full app redesign, iPhone Duo optimized",
-    "detail": "v2026.11.4 (Nov 4): rebuilt table-finding UX, native support for Apple's new dual-screen iPhone Duo form factor.",
-    "so_what": ""
-  },
-  {
-    "key": "https://www.timeout.com/newyork/bars/50-best-new-york-bars",
-    "date": "2026-11-16",
-    "headline": "Sip & Guzzle's Disco Ball Drops for Espresso Martinis",
-    "detail": "Order the oversized espresso martini upstairs at Guzzle; a disco ball spins.",
-    "so_what": ""
-  },
-  {
-    "key": "https://www.timeout.com/london/news/manchester-bar-schofields-london-082926",
-    "date": "2026-11-16",
-    "headline": "Schofield's Bar Lands London: Covent Garden Is Open",
-    "detail": "UK's best cocktail bar 3 years running opens Seven Dials site this month, first outside Manchester.",
-    "so_what": ""
-  },
-  {
-    "key": "https://resident.com/food-and-drink/2026/11/13/muje-tins-collaboration-dinner-november-16-nyc",
-    "date": "2026-11-16",
-    "headline": "M\u016aJE \u00d7 TIN's: One Night, Two Seatings, Tonight",
-    "detail": "Korean tasting menu meets Shanghainese dumplings; $175pp, 5pm and 8pm seatings.",
-    "so_what": ""
-  },
-  {
-    "key": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
-    "date": "2026-11-16",
-    "headline": "LangChain raises $300M for model-agnostic agent ops",
-    "detail": "LangSmith hits 7,000 orgs; Workday cut agent deploy time 5 months to 1 day",
-    "so_what": "Add LangSmith traces to Node agents now \u2014 catches silent failures before users do"
-  },
-  {
-    "key": "https://github.com/yc-software/qm",
-    "date": "2026-11-16",
-    "headline": "YC open-sources QM multiplayer agent harness",
-    "detail": "MIT-licensed; Slack-native; each team member gets scoped memory, sandbox, crons",
-    "so_what": "Self-host QM with your own Firebase keys \u2014 replace per-seat Claude Team spend"
-  },
-  {
-    "key": "https://blog.cloudflare.com/kitesurf-open-source/",
-    "date": "2026-11-16",
-    "headline": "Cloudflare open-sources Kitesurf agent browser",
-    "detail": "Stateless Rust/Wasm browser engine for agents; no Chromium needed",
-    "so_what": "Drop into Node agent tasks today \u2014 zero Chromium compute cost on Workers"
-  },
-  {
     "key": "https://blog.resy.com/newsroom/introducing-resy-rewards/",
     "date": "2026-11-20",
     "headline": "Resy launches Rewards loyalty program in NYC; Tock venues included in 2027 rollout",
@@ -985,5 +894,47 @@
     "headline": "GPT-6.3 Astra: 4x cheaper per coding task",
     "detail": "Same $8/$40 token price as 6.2; costs $6.13/task vs $26.54 for Claude.",
     "so_what": "Swap Node agent calls to gpt-6.3-astra this sprint \u2014 same price, ~75% lower API bill per task."
+  },
+  {
+    "key": "https://galvinrestaurants.com/boxing-day-london/",
+    "date": "2026-12-18",
+    "headline": "Galvin La Chapelle Opens Boxing Day \u2014 First Time Ever",
+    "detail": "Michelin-starred Spitalfields room; Dec 26, 3 courses \u00a385, 11:45am\u20133pm.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.theupcoming.co.uk/2026/11/27/j-sheekey-turns-covent-garden-frontage-into-festive-fishing-boat-for-perrier-jouet-christmas-theme/",
+    "date": "2026-12-18",
+    "headline": "J. Sheekey \u00d7 Perrier-Jou\u00ebt: Fishing Boat Fills St Martin's Court",
+    "detail": "Maritime installation + branded Champagne menu; runs through Jan 4, 2027.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.nbcnewyork.com/entertainment/entertainment-news/taylor-swift-celebrates-37th-birthday-dinner-new-york-city/6584728/",
+    "date": "2026-12-18",
+    "headline": "Taylor Swift's 37th Birthday: Waverly Inn Locks In",
+    "detail": "Swift, Carpenter, Hadid, Kloss, Delevingne, Antonoff \u2014 Dec 13, West Village.",
+    "so_what": ""
+  },
+  {
+    "key": "https://daily.dev/posts/github-copilot-models-deprecated-on-december-14-2026-t1ii6tqgi",
+    "date": "2026-12-18",
+    "headline": "Six Copilot models gone; MAI Flash 75% cheaper",
+    "detail": "Claude Fable 5, Haiku 4.5 and four others removed Dec 14; MAI-Code-1.1-Flash retires today",
+    "so_what": "Grep scripts for deprecated model strings today \u2014 MAI Code 2 Flash replaces at a quarter of the old input price"
+  },
+  {
+    "key": "https://alphasignal.ai/news/github-ships-gpt-6-3-astra-to-copilot-catching-twice-as-many-code-bugs",
+    "date": "2026-12-18",
+    "headline": "GPT-6.3 Astra lands in Copilot, halves tokens",
+    "detail": "Same price as 6.2; ~half tokens on agentic coding tasks",
+    "so_what": "Switch Copilot model to gpt-6.3-astra now \u2014 same cost, fewer tokens burned per PR"
+  },
+  {
+    "key": "https://www.pulumi.com/releases/changelog/2026-12-09-pulumi-agents-on-essentials/",
+    "date": "2026-12-18",
+    "headline": "Pulumi Agents GA: TypeScript infra agents, free tier",
+    "detail": "Scoped-permission infra agents now on Essentials tier from Dec 9",
+    "so_what": "Spin up a free drift-detection agent on your cloud stack this sprint \u2014 no IaC rewrite needed"
   }
 ]
