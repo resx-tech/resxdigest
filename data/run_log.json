@@ -1,19 +1,5 @@
 [
   {
-    "date": "2026-11-16",
-    "timestamp": "2026-11-16T00:19:25.092157+00:00",
-    "trigger": "manual",
-    "outcome": "completed",
-    "detail": "25 blocks posted"
-  },
-  {
-    "date": "2026-11-16",
-    "timestamp": "2026-11-16T21:57:40.705189+00:00",
-    "trigger": "scheduled",
-    "outcome": "skipped",
-    "detail": "already completed today at 2026-11-16T00:19:23.978310+00:00"
-  },
-  {
     "date": "2026-11-20",
     "timestamp": "2026-11-20T04:05:49.446131+00:00",
     "trigger": "manual",
@@ -138,5 +124,12 @@
     "trigger": "scheduled",
     "outcome": "completed",
     "detail": "22 blocks posted"
+  },
+  {
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T04:10:44.736711+00:00",
+    "trigger": "manual",
+    "outcome": "completed",
+    "detail": "23 blocks posted"
   }
 ]
