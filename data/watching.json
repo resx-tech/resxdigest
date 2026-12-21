@@ -610,5 +610,33 @@
     "importance_rank": 0,
     "merged_from": [],
     "id": "okka::LDN"
+  },
+  {
+    "name": "DOUBLES",
+    "date": "opens early 2027",
+    "blurb": "Caribbean-inspired Brooklyn Heights spot serving smash burgers, chicken roti, and smoothies.",
+    "city": "NYC",
+    "website": "https://www.doublesamg.com",
+    "instagram_handle": "",
+    "instagram_url": "",
+    "cover_image_post": "",
+    "source_url": "",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": []
+  },
+  {
+    "name": "The Wolseley New York",
+    "date": "opens 2027",
+    "blurb": "Piccadilly's grand all-day caf\u00e9 arrives in Midtown at 130 West 44th Street.",
+    "city": "NYC",
+    "website": "",
+    "instagram_handle": "",
+    "instagram_url": "",
+    "cover_image_post": "",
+    "source_url": "",
+    "category": "watching",
+    "importance_rank": 0,
+    "merged_from": []
   }
 ]

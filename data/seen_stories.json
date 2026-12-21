@@ -1,40 +1,5 @@
 [
   {
-    "key": "https://blog.resy.com/newsroom/introducing-resy-rewards/",
-    "date": "2026-11-20",
-    "headline": "Resy launches Rewards loyalty program in NYC; Tock venues included in 2027 rollout",
-    "detail": "New iOS Rewards tab pays 4x Amex Membership Rewards points per dollar at select NYC restaurants (Carne Mare, Le Crocodile, Hearth, Kiko, OPTO, Le Pavillon at launch); expands to more U.S. cities and select Tock venues in 2027, deepening Resy\u2013Tock unified rewards path.",
-    "so_what": ""
-  },
-  {
-    "key": "https://www.restaurantbusinessonline.com/technology/restaurant-loyalty-app-blackbird-launches-payment-network",
-    "date": "2026-11-20",
-    "headline": "Blackbird ships FlyCard Visa debit and Pay network",
-    "detail": "FlyCard: free Visa debit usable at any restaurant, loaded with $FLY. Blackbird Pay: 2% flat-fee card processing via NFC puck check-in.",
-    "so_what": ""
-  },
-  {
-    "key": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/",
-    "date": "2026-11-20",
-    "headline": "ChatGPT Wallet: agents now complete real purchases",
-    "detail": "OpenAI launched tokenized card payments via dots agents Nov 13.",
-    "so_what": "Agents that pay are one step from agents that book \u2014 audit ResX's booking flow for agent-initiated prepayment now."
-  },
-  {
-    "key": "https://www.testingcatalog.com/openai-launches-gpt-6-2-astra-and-sol-on-chatgpt-and-apis/",
-    "date": "2026-11-20",
-    "headline": "GPT-6.2 Sol: near-Astra quality, one-fifth cost",
-    "detail": "OpenAI shipped Sol Nov 17; $2/$10 per 1M tokens, unchanged.",
-    "so_what": "Swap Node agent calls from GPT-6 Astra to gpt-6.2-sol today \u2014 same bill, meaningfully better output."
-  },
-  {
-    "key": "https://automater.ai/news/devin-bots-cognition-persistent-coding-agents/",
-    "date": "2026-11-20",
-    "headline": "Devin Bots: persistent agent runs goals for weeks",
-    "detail": "Cognition ships coordinator agent Nov 17; delegates to parallel Devin sessions.",
-    "so_what": "Assign one Bot the goal 'keep Firebase functions green' \u2014 it files tickets and merges PRs unsupervised."
-  },
-  {
     "key": "https://www.restaurantbusinessonline.com/technology/opentable-will-require-restaurants-make-it-their-primary-reservations-system",
     "date": "2026-11-23",
     "headline": "OpenTable mandates system-of-record status, April 16",
@@ -936,5 +901,82 @@
     "headline": "Pulumi Agents GA: TypeScript infra agents, free tier",
     "detail": "Scoped-permission infra agents now on Essentials tier from Dec 9",
     "so_what": "Spin up a free drift-detection agent on your cloud stack this sprint \u2014 no IaC rewrite needed"
+  },
+  {
+    "key": "https://www.thestreet.com/restaurants/doordash-wants-to-solve-a-frustrating-restaurant-reservation-problem",
+    "date": "2026-12-21",
+    "headline": "DoorDash Reservations goes live, Dec 17",
+    "detail": "SevenRooms-powered in-app bookings now live; restaurants must be SevenRooms customers.",
+    "so_what": "This is the first time DoorDash's 42M active users have a native reservation path inside the delivery app \u2014 no redirect, no third-party handoff. Restaurants using SevenRooms now have a direct booking channel inside the country's largest delivery platform. For ResX, this is the most significant structural shift in the reservation market this year: a delivery OS with enormous consumer reach just became a reservation surface. Any restaurant operator evaluating platforms will now ask whether their reservation system connects to DoorDash's consumer funnel. If ResX doesn't have a DoorDash/SevenRooms integration story, that's a gap to address."
+  },
+  {
+    "key": "https://blog.resy.com/newsroom/resy-service-update/",
+    "date": "2026-12-21",
+    "headline": "Resy hit by security incident, offline 7+ hours",
+    "detail": "Suspicious activity Dec 16 knocked app, ResyOS, and Google widget offline mid-holiday season; service restored Dec 17.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.benzinga.com/m-a/26/12/64195607/doordash-instacart-acquisition-democratic-lawmakers-concerns",
+    "date": "2026-12-21",
+    "headline": "Senate demands DoorDash answer Instacart antitrust questions",
+    "detail": "Warren-led letter to DoorDash CEO cites 77% delivery market share; DOJ HSR clock running.",
+    "so_what": "This is active political pressure \u2014 not a think piece \u2014 on a deal that would give DoorDash/SevenRooms combined delivery and grocery dominance alongside its new reservation product. The senators specifically flag consumer data use and personalized pricing as concerns, the same regulatory vectors already threatening delivery and reservation platform fee structures. If the DOJ blocks or conditions the Instacart deal, it could also scrutinise DoorDash's SevenRooms integration as a separate bundling concern. ResX should track this: a hamstrung DoorDash reservation product is a different competitive landscape than an unconstrained one."
+  },
+  {
+    "key": "https://news-usa.today/ai-bots-flood-nyc-reservation-platforms-accelerating-scarcity-after-anti-piracy-law/",
+    "date": "2026-12-21",
+    "headline": "California bans scalping; bots still legal Jan 1",
+    "detail": "New state law bars unauthorized resale but excludes automated booking bots entirely.",
+    "so_what": "California's law (effective Jan 1, 2027) is explicitly narrower than NY's: it criminalises resale for profit but leaves the automated-bot access layer completely unaddressed. The Observer reported Dec 19 that bots firing 200 requests/hour are already exploiting this gap in NY \u2014 and California will face the same dynamic from day one. This is the reservation regulation story of the week: the legislative fix doesn't fix the bot problem, and the platform-level response (Resy banning flagged accounts, OpenTable blocking Muse) is now the de facto enforcement layer. ResX should have a clear bot-access policy and technical controls in place before California operators ask how their platform handles it."
+  },
+  {
+    "key": "https://investors.sysco.com/annual-reports-and-sec-filings/news-releases/2026/12-16-2026-133129374",
+    "date": "2026-12-21",
+    "headline": "Sysco-Restaurant Depot deal closes Dec 16",
+    "detail": "Sysco completes $29B acquisition; now supplies 725,000+ independent restaurants nationwide.",
+    "so_what": "Sysco now controls both broadline delivery and cash-and-carry supply for the overwhelming majority of independent restaurants in the US. That's the same operator segment that reservation platforms \u2014 including ResX \u2014 depend on for adoption and retention. When one company controls a restaurant's protein, produce, and smallwares purchasing, it has relationship leverage that extends into tech stack decisions. Watch for Sysco to bundle data or loyalty offerings through its new Restaurant Depot footprint. This is an upstream consolidation that changes the independent-operator landscape ResX is selling into."
+  },
+  {
+    "key": "https://eightish.co.uk/vs/quandoo",
+    "date": "2026-12-21",
+    "headline": "Quandoo full shutdown 10 days away, Dec 31",
+    "detail": "App, website, all infrastructure permanently offline Dec 31; 17,000+ European restaurants now platform-less.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.corporatejetinvestor.com/news/air-dorsia/",
+    "date": "2026-12-21",
+    "headline": "Dorsia launches Air Dorsia private aviation programme",
+    "detail": "New charter flight booking in-app plus $250k Dorsia Pro membership tier; NYC/Miami/Aspen routes Dec 16.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.linkedin.com/company/blackbirdlabsinc",
+    "date": "2026-12-21",
+    "headline": "Blackbird Breakfast Club NYC relaunched, sold out fast",
+    "detail": "New NYC coffee pass launched this week; sold out in under 14 hours; waitlist now open.",
+    "so_what": ""
+  },
+  {
+    "key": "https://claude.com/product/claude-duet",
+    "date": "2026-12-21",
+    "headline": "Claude Duet goes GA, no waitlist",
+    "detail": "Proactive email, calendar, task agent; free on existing Pro/Team plans",
+    "so_what": "Enable Duet for the team this week \u2014 handles async triage and email drafts at zero added cost on your current plan"
+  },
+  {
+    "key": "https://mistral.ai/news/mistral-5/",
+    "date": "2026-12-21",
+    "headline": "Mistral 5 Nano ships free for sub-$1B teams",
+    "detail": "Open-weight MoE, $0.105/M tokens, runs on one H100",
+    "so_what": "Run Nano via API today for Node agent tasks \u2014 3x cheaper than Claude Haiku at no licence cost"
+  },
+  {
+    "key": "https://vercel.com/blog/state-of-production-ai-2026",
+    "date": "2026-12-21",
+    "headline": "Vercel: open-weight models hit 62% of tokens",
+    "detail": "7% to 62% token share in 11 months; closed models 3x pricier",
+    "so_what": "Audit your Node agent's model calls \u2014 swap high-volume, lower-stakes tasks to open-weight to cut API spend now"
   }
 ]
