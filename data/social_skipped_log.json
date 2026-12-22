@@ -1,70 +1,5 @@
 [
   {
-    "date": "2026-11-19",
-    "subject": "Mariah Carey Holiday Bar Mayfair",
-    "url": "https://thenudge.com/london-restaurants-opening-soon/",
-    "reason": "Opens today (Nov 19) in Mayfair \u2014 huge cultural moment \u2014 but the only source URL is an already-sent Nudge roundup; no single-subject article retrieved and no verified post permalink found; cannot ship without a clean link",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-19",
-    "subject": "Cervecer\u00eda Los Primos opens today Borough Yards",
-    "url": "https://www.hot-dinners.com/Features/Articles/coming-soon-new-restaurants-opening-in-london",
-    "reason": "Barrafina team opens today with free ca\u00f1a on the house \u2014 genuinely exciting \u2014 but only source is an upcoming-restaurants roundup; no single-subject article or real post permalink retrieved",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-19",
-    "subject": "Ambassadors Clubhouse NYC Infatuation #1",
-    "url": "https://takingthekids.com/this-new-york-restaurant-was-just-ranked-no-1-among-nyc-s-best-new-restaurants-of-2026-0eef0584/",
-    "reason": "Ranking moment was Nov 9 (10 days ago), source is a family travel site not credible editorial, no real post permalink retrieved; moment has peaked",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-19",
-    "subject": "Yo-Chi Notting Hill fro-yo London",
-    "url": "https://www.instagram.com/p/DcTNRrVCinJ/",
-    "reason": "Mentioned in Infatuation London piece today but opening-day post is of unknown age (likely 3+ weeks old); could not verify freshness \u2014 posted_days_ago would be 999, auto-drop",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-19",
-    "subject": "Soraya (Lagana/Bottarga team Persian opening)",
-    "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/hot-right-now-london-s-hottest-restaurants",
-    "reason": "Very buzzy (everyone wants a table, creme brulee cheesecake) but source URL is already-sent roundup; no single-subject article or verified post permalink retrieved",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-19",
-    "subject": "James Dimitri TikTok on Lenny's Apizza",
-    "url": "https://www.tiktok.com/@jamesdimitritieats/video/7702146533575232801",
-    "reason": "Lenny's permanent Covent Garden opening is an already-featured moment; dropped to avoid repeat",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-19",
-    "subject": "Vesper off-menu burger Clerkenwell",
-    "url": "https://www.theinfatuation.com/london/reviews/vesper-exmouth-market",
-    "reason": "Vesper opening already featured as 'jackson boxer vesper opening' moment; same venue, same dish \u2014 repeat",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-19",
-    "subject": "PAM live-fire Thai Farringdon",
-    "url": "https://www.hot-dinners.com/London-restaurants/Shoreditch-Clerkenwell/pam-thai-live-fire-farringdon",
-    "reason": "On Hot Dinners Hot Right Now list; Karla Knowles standalone restaurant (already featured as 'karla knowles summer pop-up dinners' moment), and no real post permalink retrieved",
-    "source_type": "researched"
-  },
-  {
-    "date": "2026-11-19",
-    "pinned_input": "",
-    "subject": "Infatuation London 2026 dish list",
-    "url": "https://infatuationlondon.substack.com/p/londons-most-influential-dishes-of",
-    "reason": "diversity_cap",
-    "detail": "already have an item from account 'infatuation_london' in this digest",
-    "source_type": "researched"
-  },
-  {
     "date": "2026-11-24",
     "subject": "Straker NYC Soho",
     "url": "https://wheresthebuzz.substack.com/p/wheres-the-buzz-new-york-city-november",
@@ -615,6 +550,114 @@
     "subject": "UOVO white truffle tagliatelle season",
     "url": "https://jeremyjacobowitz.substack.com/p/viral-cinnamon-rolls-arrive-in-nyc",
     "reason": "White truffle season is well-established; not specific enough to one new moment to drive FOMO today; lacks the timeliness spike of opening-day content",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-22",
+    "subject": "Nikuya Tanaka NYC",
+    "url": "https://secretnyc.co/new-restaurants-bars-nyc-december-2026/",
+    "reason": "no_usable_link",
+    "detail": "no valid post permalink and no single-subject editorial lead (roundup/guide URLs rejected)",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-22",
+    "subject": "Wright Brothers Covent Garden",
+    "url": "https://www.chattingfood.com/post/hot-new-restaurant-openings-and-news-december-2026",
+    "reason": "no_usable_link",
+    "detail": "no valid post permalink and no single-subject editorial lead (roundup/guide URLs rejected)",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-22",
+    "subject": "YO\u016aK NYC",
+    "url": "https://secretnyc.co/new-restaurants-bars-nyc-december-2026/",
+    "reason": "no_usable_link",
+    "detail": "no valid post permalink and no single-subject editorial lead (roundup/guide URLs rejected)",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-22",
+    "subject": "H. Valley De Nuit West Village",
+    "url": "https://www.instagram.com/p/DgsTAOCRM6a/",
+    "reason": "URL already in sent list \u2014 deduped",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-22",
+    "subject": "C.R.O.C. Velvet Cowboy speakeasy UWS",
+    "url": "https://www.instagram.com/reel/DgQCq-oRDT9/",
+    "reason": "Moment already featured (c.r.o.c. underground cocktail bar opens beneath velvet cowboy, uws, dec 3 2026)",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-22",
+    "subject": "Tiernan & Sons F\u00f3id\u00edn Meara Highbury",
+    "url": "https://uk.style.yahoo.com/11-best-london-restaurants-opening-000403763.html",
+    "reason": "Opened Dec 5 \u2014 17 days ago, outside the 14-day freshness window; no recent post permalink found",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-22",
+    "subject": "Homer Lobster Soho London",
+    "url": "https://www.chattingfood.com/post/hot-new-restaurant-openings-and-news-december-2026",
+    "reason": "Opened Dec 1 \u2014 21 days ago, too stale for the feed",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-22",
+    "subject": "Caravan Southbank",
+    "url": "https://www.resetmagazine.co.uk/food-and-drinks/december-in-food-our-fav-new-restaurants-bakeries-and-bars-to-try-during-the-holidays",
+    "reason": "Opened Dec 3 \u2014 19 days ago, borderline stale and not distinctive enough visually for a scroll-stop",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-22",
+    "subject": "Ludico Tribeca European restaurant",
+    "url": "https://secretnyc.co/new-restaurants-bars-nyc-december-2026/",
+    "reason": "No single craveable visual hook or viral moment; large European-inspired concept with no unique dish angle standing out yet",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-22",
+    "subject": "Reemies Cakes Notting Hill banana bakery",
+    "url": "https://www.resetmagazine.co.uk/food-and-drinks/december-in-food-our-fav-new-restaurants-bakeries-and-bars-to-try-during-the-holidays",
+    "reason": "Niche bakery concept, opened Dec 11, interesting but off-brand for a going-out/reservation app feed",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-22",
+    "subject": "Levanto Ligurian SoHo",
+    "url": "https://secretnyc.co/new-restaurants-bars-nyc-december-2026/",
+    "reason": "No single hero dish creating scroll-stop momentum; dropped in favour of stronger openers with more distinct visual identity",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-22",
+    "subject": "Boucherie UWS third NYC location",
+    "url": "https://secretnyc.co/new-restaurants-bars-nyc-december-2026/",
+    "reason": "255-seat French brasserie chain extension \u2014 not on-the-way-up momentum, too mainstream for ResX's downtown voice",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-22",
+    "subject": "The King of Soho late-night bar",
+    "url": "https://www.resetmagazine.co.uk/food-and-drinks/december-in-food-our-fav-new-restaurants-bakeries-and-bars-to-try-during-the-holidays",
+    "reason": "Opened Dec 7 \u2014 15 days ago, just outside freshness window and already featured as a moment in prior sends",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-22",
+    "subject": "Bancone Oxford Street 7th London site",
+    "url": "https://uk.style.yahoo.com/11-best-london-restaurants-opening-000403763.html",
+    "reason": "Moment already featured (bancone opens its seventh london site on oxford street today) \u2014 deduped",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-22",
+    "subject": "NYC Christmas Day restaurant roundup",
+    "url": "https://roamrecs.com/guide/restaurants-open-christmas-eve-christmas-day-nyc",
+    "reason": "Roundup guide \u2014 not acceptable as a lead link per rules; individual venue angle used instead (Seven Fishes)",
     "source_type": "researched"
   }
 ]
