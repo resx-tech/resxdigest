@@ -659,5 +659,68 @@
     "url": "https://roamrecs.com/guide/restaurants-open-christmas-eve-christmas-day-nyc",
     "reason": "Roundup guide \u2014 not acceptable as a lead link per rules; individual venue angle used instead (Seven Fishes)",
     "source_type": "researched"
+  },
+  {
+    "date": "2026-12-24",
+    "subject": "Lady Delilah NYC supper club",
+    "url": "https://wheresthebuzz.substack.com/p/wheres-the-buzz-new-york-city-december",
+    "reason": "already-featured moment: 'h.wood group debut nyc supper club opening, art deco underground, meatpacking district'",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-24",
+    "subject": "H. Valley De Nuit West Village",
+    "url": "https://www.instagram.com/p/DgsTAOCRM6a/",
+    "reason": "already-featured moment and already-sent URL",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-24",
+    "subject": "C.R.O.C. speakeasy Velvet Cowboy UWS",
+    "url": "https://www.instagram.com/reel/DgQCq-oRDT9/",
+    "reason": "already-featured moment: 'c.r.o.c. underground cocktail bar opens beneath velvet cowboy, uws, dec 3 2026'",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-24",
+    "subject": "Levanto Ligurian SoHo",
+    "url": "https://secretnyc.co/new-restaurants-bars-nyc-december-2026/",
+    "reason": "no post permalink or verified account found in fetched article; would require guessing handle",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-24",
+    "subject": "Sparrow Italia Chelsea",
+    "url": "https://wheresthebuzz.substack.com/p/wheres-the-buzz-new-york-city-december",
+    "reason": "source article is 16 days old and a multi-venue roundup (banned as lead); no post permalink extracted",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-24",
+    "subject": "Brasserie Boulud UWS Daniel Boulud",
+    "url": "https://wheresthebuzz.substack.com/p/wheres-the-buzz-new-york-city-december",
+    "reason": "source article is 16 days old and multi-venue roundup; no post permalink; restaurant was described as upcoming as of Dec 8, insufficient freshness confirmation",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-24",
+    "subject": "London Christmas Eve dining roundups",
+    "url": "https://www.forbes.com/sites/rachel-dube/2026/12/13/the-most-festive-spots-to-eat-and-drink-in-london-for-christmas-2026/",
+    "reason": "all London sources were multi-venue roundups (banned as leads); no post permalinks or verified single-subject Instagram content found within search and fetch budget",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-24",
+    "subject": "Togyushi wagyu x Oishii Strawberry Christmas omakase",
+    "url": "https://www.bkmag.com/2026/12/23/where-to-get-an-unforgettable-christmas-dinner-or-brunch-in-new-york/",
+    "reason": "already included as a component of the Christmas Eve post_idea; no standalone post permalink found; would duplicate the same source account",
+    "source_type": "researched"
+  },
+  {
+    "date": "2026-12-24",
+    "subject": "YOUK contemporary Thai restaurant Greenwich Village",
+    "url": "https://secretnyc.co/new-restaurants-bars-nyc-december-2026/",
+    "reason": "opens December 21 (3 days ago) but no post permalink extracted from article; would require guessing handle",
+    "source_type": "researched"
   }
 ]
