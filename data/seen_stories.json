@@ -1,89 +1,5 @@
 [
   {
-    "key": "https://www.restaurantbusinessonline.com/technology/opentable-will-require-restaurants-make-it-their-primary-reservations-system",
-    "date": "2026-11-23",
-    "headline": "OpenTable mandates system-of-record status, April 16",
-    "detail": "New terms require restaurants to make OpenTable primary reservation system or leave.",
-    "so_what": "OpenTable is forcing a binary choice on 60,000 restaurants: make it your system of record or exit the platform. Major multi-platform groups like Wolfgang Puck Fine Dining and Altamarea are openly weighing departure. The stated rationale is blocking 'bad actors' scraping availability and guest data \u2014 the same AI-agent enforcement problem flagged in the prior digest. The practical effect: operators running OpenTable + SevenRooms (or OpenTable + Resy) in parallel must restructure or defect. This is the most significant structural lever any reservation platform has pulled in years. ResX needs a clear position on where it sits in a world where operators are being forced off multi-platform stacks \u2014 and whether that creates an opening or a constraint."
-  },
-  {
-    "key": "https://www.restaurantbusinessonline.com/technology/doj-set-review-doordash-instacart-deal-potential-antitrust-issues",
-    "date": "2026-11-23",
-    "headline": "DOJ reviews DoorDash\u2013Instacart deal; SevenRooms ownership in play",
-    "detail": "DOJ takes antitrust lead on $17B deal; $1.25B breakup fee if blocked.",
-    "so_what": "DoorDash owns SevenRooms. If DOJ review leads to forced divestitures or a blocked deal, the question of who owns SevenRooms \u2014 and what happens to its roadmap and restaurant relationships \u2014 becomes live. DOJ antitrust review doesn't mean the deal dies, but it does mean uncertainty over DoorDash's ability to integrate SevenRooms fully into the Instacart+DoorDash commerce stack. For ResX, that uncertainty is an opening: operators on SevenRooms may hesitate to deepen their DoorDash integration if regulatory outcomes are unclear. The deal is not expected to close until end of 2027 or H1 2028, so this watch window is long."
-  },
-  {
-    "key": "https://retailslop.substack.com/p/retail-around-the-world-23-november",
-    "date": "2026-11-23",
-    "headline": "Wonder explores Grubhub sale to retailers",
-    "detail": "Wonder approaching Walmart, Target, Kroger; no deal confirmed yet.",
-    "so_what": "Wonder filed its S-1 (already briefed) with Grubhub as a core asset. Now, within weeks of that filing, it's actively shopping Grubhub to major retailers \u2014 a signal that the IPO story Wonder wants to tell investors may not include last-mile delivery. If Grubhub lands at Walmart or Kroger, it becomes a retail-integrated delivery platform with enormous consumer reach, not an independent restaurant-delivery app. That changes the competitive map for every platform trying to own the dine-out occasion end-to-end. It also accelerates the Wonder S-1 timeline question: what does Wonder look like as a public company without Grubhub, and what does that mean for its reservation and guest-data infrastructure decisions before listing?"
-  },
-  {
-    "key": "https://nrn.com/restaurant-technology/doordash-pushes-back-on-ftc-pricing-inquiry-we-don-t-do-surveillance-pricing-",
-    "date": "2026-11-23",
-    "headline": "FTC probes DoorDash on personalized pricing; DoorDash pushes back",
-    "detail": "FTC surveillance pricing inquiry covers DoorDash, Uber, Instacart; DoorDash denies.",
-    "so_what": "The FTC is formally investigating whether DoorDash uses consumer data to set personalized prices. DoorDash's defense draws a line between 'surveillance pricing' and 'loyalty pricing' \u2014 a distinction that will matter for every platform that uses guest history to shape offers or availability. If regulators conclude that using behavioral data to price is anticompetitive, it sets a precedent that reaches reservation platforms too: dynamic pricing by demand tier, loyalty-tier priority booking, and guest-data-driven upsells are all in the same conceptual territory. ResX should track how DoorDash's argument holds up \u2014 the framing it uses to defend loyalty-based differentiation is likely the same framing ResX would need."
-  },
-  {
-    "key": "https://hellohellobar.com/menus/",
-    "date": "2026-11-23",
-    "headline": "Hello Hello's $14 Espresso Martini Runs All Week",
-    "detail": "Chelsea caf\u00e9-bar uses house-distilled 11th Hour coffee liqueur; happy hour 4\u20137pm daily.",
-    "so_what": ""
-  },
-  {
-    "key": "https://diningout.com/new-york/this-week-in-new-york-dining-november3-2026",
-    "date": "2026-11-23",
-    "headline": "Atoboy \u00d7 Katz's: Pastrami Naengchae, Through November",
-    "detail": "Katz's pastrami in a Korean chilled noodle dish; glass noodles, rye croutons, mustard dressing.",
-    "so_what": ""
-  },
-  {
-    "key": "https://broadsheet.com/london/articles/five-feet-pizza-bermondsey",
-    "date": "2026-11-23",
-    "headline": "Five Feet Opens Bermondsey: UK's Best Pizza Already",
-    "detail": "Legare, WatchHouse, and Dusty Knuckle trio won National Pizza Award before Nov 17 opening.",
-    "so_what": ""
-  },
-  {
-    "key": "https://fatboyzine.substack.com/p/just-a-bite-20th-november-2026",
-    "date": "2026-11-23",
-    "headline": "The Dreamery \u00d7 Casa Lawa: Sicilian Gelato, Four Days",
-    "detail": "Spent Coffee Gelato and Sicilian wines at De Beauvoir ice cream bar, Nov 26\u201329.",
-    "so_what": ""
-  },
-  {
-    "key": "https://www.8it.world/nyc/this-weekends-must-eats-2026-11-20/",
-    "date": "2026-11-23",
-    "headline": "Burrito Burrito \u00d7 Taqueria Ramirez One-Night Greenpoint",
-    "detail": "Indian-inspired tortillas meet Ramirez meats; DJs and Liga MX at Socceria, Nov 20.",
-    "so_what": ""
-  },
-  {
-    "key": "https://datanorth.ai/news/gemini-4-carbon-all-paying-developers",
-    "date": "2026-11-23",
-    "headline": "Gemini 4 Carbon API price doubles Dec 1",
-    "detail": "Carbon introductory rate ends Nov 30; doubles to $4/$20 per 1M tokens.",
-    "so_what": "Lock in Carbon API calls against Node agents before Dec 1 \u2014 same quality, half the cost."
-  },
-  {
-    "key": "https://news.cocoloop.cn/en/2026/11/replit-missions-agent-swarm/",
-    "date": "2026-11-23",
-    "headline": "Replit Missions: set goal, budget, let agents build",
-    "detail": "Agent swarm harness ships Nov 17; built internal monitoring tool in 2 days, $3K.",
-    "so_what": "Assign one bounded internal tool \u2014 e.g. a Firebase log dashboard \u2014 with hard budget and approval gates."
-  },
-  {
-    "key": "https://stripe.dev/blog",
-    "date": "2026-11-23",
-    "headline": "Stripe open-sources eval harness for coding agents",
-    "detail": "Stripe evals: 69 payment scenarios; agents pass only 29% of full criteria runs.",
-    "so_what": "Run Forge against your Node/Stripe integration now \u2014 catch agent-written payment bugs before they hit prod."
-  },
-  {
     "key": "https://www.startupdaily.net/topic/business/ordering-platform-meu-exits-to-opentable-for-450-million/",
     "date": "2026-11-27",
     "headline": "OpenTable acquires me&u for $450M, adding AI-native order-pay-CRM stack",
@@ -978,5 +894,82 @@
     "headline": "Vercel: open-weight models hit 62% of tokens",
     "detail": "7% to 62% token share in 11 months; closed models 3x pricier",
     "so_what": "Audit your Node agent's model calls \u2014 swap high-volume, lower-stakes tasks to open-weight to cut API spend now"
+  },
+  {
+    "key": "https://bytewire.news/observer-ai-bots-fuel-nyc-restaurant-reservation-arms-race-driving-no-shows-and-overwhelming-systems/",
+    "date": "2026-12-25",
+    "headline": "Reservation bots: Resy data shows 4x no-show rate",
+    "detail": "Observer Dec 19: AI-booked reservations 4x more likely to no-show; bots firing 200 req/hr on Resy.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.restaurantbusinessonline.com/technology/restaurant-loyalty-app-blackbird-launches-payment-network",
+    "date": "2026-12-25",
+    "headline": "Blackbird Pay live: flat 2% restaurant payments",
+    "detail": "Blockchain-powered payments network launched Dec 14; charges restaurants 2% flat vs ~3.5% legacy.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.opentable.com/blog/press/page/opentable-gift-card/",
+    "date": "2026-12-25",
+    "headline": "OpenTable launches Visa Gift Card, US-wide",
+    "detail": "Dining-only Visa debit gift card; accepted anywhere Visa accepted; Blackhawk Network partnership.",
+    "so_what": ""
+  },
+  {
+    "key": "https://resy.com/cities/new-york-ny/venues/fouquets-new-york",
+    "date": "2026-12-25",
+    "headline": "Fouquet's \u00d7 Jimmy Choo: Dinner, Film, Christmas Eve",
+    "detail": "Resy-ticketed prix fixe + Home Alone 2 screening in hotel's Cannes Cinema; runs Dec 26 too.",
+    "so_what": ""
+  },
+  {
+    "key": "https://resy.com/cities/new-york-ny/venues/good-time-country-buffet",
+    "date": "2026-12-25",
+    "headline": "Good Time Country Buffet's $45 Christmas Buffet",
+    "detail": "Carving station served by Santa, downstairs holiday bar; Resy tickets $45, Dec 24\u201325.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.yahoo.com/lifestyle/food-drink/articles/where-eat-christmas-york-city-233944299.html",
+    "date": "2026-12-25",
+    "headline": "Pizza Studio Tamaki: Japanese Feast of Seven Fishes",
+    "detail": "Tokyo-Neapolitan pizzeria does $95 multi-course seafood: hamachi, Hokkaido scallops, crab, Dec 24.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.redroosterharlem.com/christmas-eve-christmas-day",
+    "date": "2026-12-25",
+    "headline": "Red Rooster Harlem: All-Day Christmas With Live Music",
+    "detail": "Harmony Bartz noon, Trae Crudup 7pm; $90 feast upstairs, $85 buffet + $20 cover at Ginny's.",
+    "so_what": ""
+  },
+  {
+    "key": "https://www.factlondon.com/festive/restaurants-open-on-boxing-day-in-london",
+    "date": "2026-12-25",
+    "headline": "Duck & Waffle Boxing Day Brunch, 9am\u20134pm",
+    "detail": "Caviar & Sourdough Blini, Duck Benedict, Festive Burger; 40th-floor, open when most kitchens shut.",
+    "so_what": ""
+  },
+  {
+    "key": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review",
+    "date": "2026-12-25",
+    "headline": "OpenAI ships 3 prebuilt code agents",
+    "detail": "Code review, CI diagnosis, security review; read-only GitHub; free in beta",
+    "so_what": "Point openai-code-review-v1 at any open TypeScript PR today \u2014 zero extra API cost in public beta"
+  },
+  {
+    "key": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+    "date": "2026-12-25",
+    "headline": "Claude Opus 5.6 and Sonnet 5.6 live",
+    "detail": "Same price as 5.5; stronger coding; October 2026 knowledge cutoff",
+    "so_what": "Swap Claude Code to Opus 5.6 now \u2014 better TypeScript output, same $4/$20 per million tokens"
+  },
+  {
+    "key": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+    "date": "2026-12-25",
+    "headline": "DeepSeek V4.1 Flash 1214 upgrades coding agents",
+    "detail": "Dec 14 checkpoint; stronger long-horizon agent tasks; $0.15/$0.60 off-peak",
+    "so_what": "Route high-volume Node agent calls to deepseek-flash off-peak \u2014 4x cheaper than Claude Haiku per token"
   }
 ]
